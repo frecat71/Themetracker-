@@ -1,15 +1,15 @@
 {
-  "fetched_at": "2026-12-03T21:40:56Z",
+  "fetched_at": "2026-12-04T11:10:11Z",
   "themes": {
     "AI & Tech": {
       "perfs": {
         "1D": null,
-        "1W": 11.76,
-        "1M": -3.1199999999999997,
-        "3M": -11.378333333333332,
-        "YTD": 13.161666666666667
+        "1W": 9.709999999999999,
+        "1M": -4.183333333333333,
+        "3M": -12.113333333333335,
+        "YTD": 12.43
       },
-      "score": 37.23333333333333,
+      "score": 38.233333333333334,
       "etfs_p1": [
         "BOTZ",
         "AIQ",
@@ -22,12 +22,12 @@
     "Semiconductors": {
       "perfs": {
         "1D": null,
-        "1W": 14.457999999999998,
-        "1M": -5.578,
-        "3M": -12.065999999999999,
-        "YTD": 43.396
+        "1W": 8.388,
+        "1M": -6.58,
+        "3M": -16.064,
+        "YTD": 39.422
       },
-      "score": 45.019999999999996,
+      "score": 48.9,
       "etfs_p1": [
         "SOXX",
         "SMH",
@@ -39,12 +39,12 @@
     "Cybersecurity": {
       "perfs": {
         "1D": null,
-        "1W": 17.105,
-        "1M": 15.945,
-        "3M": 21.47,
-        "YTD": 65.45
+        "1W": 13.245000000000001,
+        "1M": 15.515,
+        "3M": 21.905,
+        "YTD": 64.84
       },
-      "score": 4.800000000000001,
+      "score": 6.300000000000001,
       "etfs_p1": [
         "HACK",
         "CIBR"
@@ -58,7 +58,7 @@
         "3M": -1.395,
         "YTD": 21.105
       },
-      "score": 26.85,
+      "score": 22.2,
       "etfs_p1": [
         "WCLD",
         "SKYY"
@@ -72,7 +72,7 @@
         "3M": -13.96,
         "YTD": 13.93
       },
-      "score": 55.400000000000006,
+      "score": 46.0,
       "etfs_p1": [
         "DTCR"
       ]
@@ -80,12 +80,12 @@
     "Nuclear": {
       "perfs": {
         "1D": null,
-        "1W": 11.015,
-        "1M": -4.1075,
-        "3M": -26.015,
-        "YTD": -24.345
+        "1W": 8.727500000000001,
+        "1M": -4.6325,
+        "3M": -26.7025,
+        "YTD": -24.9425
       },
-      "score": 46.0,
+      "score": 42.875,
       "etfs_p1": [
         "URA",
         "URNM",
@@ -96,12 +96,12 @@
     "Clean Energy": {
       "perfs": {
         "1D": null,
-        "1W": 12.06,
-        "1M": -4.906666666666667,
-        "3M": -12.909999999999998,
-        "YTD": -8.466666666666667
+        "1W": 10.073333333333332,
+        "1M": -6.416666666666667,
+        "3M": -13.666666666666666,
+        "YTD": -9.036666666666667
       },
-      "score": 43.9,
+      "score": 46.63333333333333,
       "etfs_p1": [
         "ICLN",
         "QCLN",
@@ -111,12 +111,12 @@
     "Infrastructure": {
       "perfs": {
         "1D": null,
-        "1W": 6.8500000000000005,
-        "1M": -0.26666666666666666,
-        "3M": -2.22,
-        "YTD": 11.553333333333333
+        "1W": 6.203333333333333,
+        "1M": 0.2733333333333334,
+        "3M": -2.53,
+        "YTD": 11.526666666666666
       },
-      "score": 29.2,
+      "score": 23.166666666666668,
       "etfs_p1": [
         "PAVE",
         "IFRA",
@@ -126,12 +126,12 @@
     "Defense": {
       "perfs": {
         "1D": null,
-        "1W": 8.2025,
-        "1M": 1.05,
-        "3M": -2.6975,
-        "YTD": 0.825
+        "1W": 6.8,
+        "1M": 2.285,
+        "3M": -2.4175,
+        "YTD": 0.7525
       },
-      "score": 22.8,
+      "score": 17.475,
       "etfs_p1": [
         "ITA",
         "PPA",
@@ -142,12 +142,12 @@
     "Biotech": {
       "perfs": {
         "1D": null,
-        "1W": 4.525,
-        "1M": 5.755000000000001,
-        "3M": 3.12,
-        "YTD": 34.709999999999994
+        "1W": 3.34,
+        "1M": 2.785,
+        "3M": 3.54,
+        "YTD": 34.4
       },
-      "score": 19.0,
+      "score": 19.599999999999998,
       "etfs_p1": [
         "XBI",
         "IBB"
@@ -156,12 +156,12 @@
     "EV & Mobility": {
       "perfs": {
         "1D": null,
-        "1W": 8.045,
-        "1M": -4.1850000000000005,
-        "3M": -21.11,
+        "1W": 5.675,
+        "1M": -5.5600000000000005,
+        "3M": -20.965,
         "YTD": -8.715
       },
-      "score": 48.3,
+      "score": 49.1,
       "etfs_p1": [
         "DRIV",
         "LIT"
@@ -175,7 +175,7 @@
         "3M": -18.35,
         "YTD": -20.43
       },
-      "score": 66.0,
+      "score": 57.8,
       "etfs_p1": [
         "FINX",
         "ARKF"
@@ -184,12 +184,12 @@
     "Materials": {
       "perfs": {
         "1D": null,
-        "1W": 9.23,
-        "1M": -3.696,
-        "3M": -25.814,
-        "YTD": -12.248000000000001
+        "1W": 2.468,
+        "1M": -9.018,
+        "3M": -27.139999999999997,
+        "YTD": -14.306000000000001
       },
-      "score": 46.86,
+      "score": 60.36,
       "etfs_p1": [
         "XME",
         "PICK",
@@ -206,7 +206,7 @@
         "3M": -9.29,
         "YTD": 8.51
       },
-      "score": 33.199999999999996,
+      "score": 27.899999999999995,
       "etfs_p1": [
         "MTUM"
       ]
@@ -214,12 +214,12 @@
     "Crypto": {
       "perfs": {
         "1D": null,
-        "1W": -12.926666666666668,
-        "1M": -32.660000000000004,
-        "3M": -36.03,
-        "YTD": -40.446666666666665
+        "1W": -14.526666666666666,
+        "1M": -36.166666666666664,
+        "3M": -36.04666666666667,
+        "YTD": -41.916666666666664
       },
-      "score": 75.7,
+      "score": 75.6,
       "etfs_p1": [
         "IBIT",
         "FBTC",
@@ -234,12 +234,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 7.56,
-        "1M": -2.72,
-        "3M": -12.2,
-        "YTD": -13.22
+        "1W": 0.83,
+        "1M": -7.01,
+        "3M": -15.13,
+        "YTD": -15.79
       },
-      "score": 38.699999999999996
+      "score": 58.400000000000006
     },
     "AIQ": {
       "name": "Global X Artificial Intelligence & Tech",
@@ -247,12 +247,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 8.26,
-        "1M": -2.75,
-        "3M": -9.95,
-        "YTD": 13.84
+        "1W": 2.69,
+        "1M": -4.84,
+        "3M": -11.43,
+        "YTD": 12.02
       },
-      "score": 38.199999999999996
+      "score": 46.5
     },
     "ROBO": {
       "name": "ROBO Global Robotics & Automation",
@@ -265,7 +265,7 @@
         "3M": -11.09,
         "YTD": 2.32
       },
-      "score": 48.0
+      "score": 39.599999999999994
     },
     "IRBO": {
       "name": "iShares Robotics & AI Multisector",
@@ -278,7 +278,7 @@
         "3M": -13.18,
         "YTD": 34.02
       },
-      "score": 38.5
+      "score": 33.1
     },
     "ARTY": {
       "name": "iShares Future AI & Tech Active",
@@ -291,7 +291,7 @@
         "3M": -13.18,
         "YTD": 34.02
       },
-      "score": 39.5
+      "score": 34.1
     },
     "BAI": {
       "name": "iShares A.I. Innovation & Tech Active",
@@ -304,7 +304,7 @@
         "3M": -12.99,
         "YTD": 13.63
       },
-      "score": 24.099999999999998
+      "score": 20.9
     },
     "CHAT": {
       "name": "Roundhill Generative AI & Tech",
@@ -317,7 +317,7 @@
         "3M": -15.85,
         "YTD": 23.95
       },
-      "score": 29.2
+      "score": 24.6
     },
     "HUMN": {
       "name": "Tema Humanoid Robotics & AI",
@@ -330,7 +330,7 @@
         "3M": -6.42,
         "YTD": -6.7
       },
-      "score": 14.2
+      "score": 10.4
     },
     "THNQ": {
       "name": "ROBO Global Artificial Intelligence",
@@ -343,7 +343,7 @@
         "3M": -8.86,
         "YTD": 28.38
       },
-      "score": 34.9
+      "score": 29.9
     },
     "AIVL": {
       "name": "WisdomTree US AI Enhanced Value",
@@ -356,7 +356,7 @@
         "3M": 0.07,
         "YTD": 16.72
       },
-      "score": 30.9
+      "score": 28.700000000000003
     },
     "SOXX": {
       "name": "iShares Semiconductor",
@@ -364,12 +364,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 15.1,
-        "1M": -4.97,
-        "3M": -12.01,
-        "YTD": 46.74
+        "1W": 4.38,
+        "1M": -6.79,
+        "3M": -19.24,
+        "YTD": 39.41
       },
-      "score": 43.29999999999999
+      "score": 54.199999999999996
     },
     "SMH": {
       "name": "VanEck Semiconductor",
@@ -377,12 +377,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 11.06,
-        "1M": -9.52,
-        "3M": -15.1,
-        "YTD": 30.28
+        "1W": 1.91,
+        "1M": -11.07,
+        "3M": -20.91,
+        "YTD": 24.52
       },
-      "score": 60.099999999999994
+      "score": 68.1
     },
     "PSI": {
       "name": "Invesco Dynamic Semiconductors",
@@ -395,7 +395,7 @@
         "3M": -12.56,
         "YTD": 43.81
       },
-      "score": 35.0
+      "score": 29.999999999999996
     },
     "FTXL": {
       "name": "First Trust Nasdaq Semiconductor",
@@ -408,7 +408,7 @@
         "3M": -8.78,
         "YTD": 54.89
       },
-      "score": 38.699999999999996
+      "score": 33.5
     },
     "SOXQ": {
       "name": "Invesco PHLX Semiconductor",
@@ -416,12 +416,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 14.06,
-        "1M": -5.6,
-        "3M": -11.88,
-        "YTD": 41.26
+        "1W": 3.58,
+        "1M": -7.24,
+        "3M": -18.83,
+        "YTD": 34.48
       },
-      "score": 48.0
+      "score": 58.7
     },
     "XSD": {
       "name": "SPDR S&P Semiconductor",
@@ -434,7 +434,7 @@
         "3M": -7.51,
         "YTD": 37.61
       },
-      "score": 31.4
+      "score": 26.2
     },
     "HACK": {
       "name": "Amplify Cybersecurity",
@@ -442,12 +442,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 17.43,
-        "1M": 17.98,
-        "3M": 26.76,
+        "1W": 14.02,
+        "1M": 18.18,
+        "3M": 27.66,
         "YTD": 75.91
       },
-      "score": 4.2
+      "score": 5.2
     },
     "CIBR": {
       "name": "First Trust NASDAQ Cybersecurity",
@@ -455,12 +455,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 16.78,
-        "1M": 13.91,
-        "3M": 16.18,
-        "YTD": 54.99
+        "1W": 12.47,
+        "1M": 12.85,
+        "3M": 16.15,
+        "YTD": 53.77
       },
-      "score": 5.4
+      "score": 7.4
     },
     "BUG": {
       "name": "Global X Cybersecurity",
@@ -468,12 +468,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": 19.13,
-        "1M": 21.14,
-        "3M": 36.14,
-        "YTD": 86.24
+        "1W": 14.8,
+        "1M": 20.35,
+        "3M": 36.67,
+        "YTD": 85.62
       },
-      "score": 1.2000000000000002
+      "score": 2.2
     },
     "WCBR": {
       "name": "WisdomTree Cybersecurity",
@@ -481,12 +481,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": 18.79,
-        "1M": 19.18,
-        "3M": 34.45,
-        "YTD": 93.8
+        "1W": 13.82,
+        "1M": 19.06,
+        "3M": 34.63,
+        "YTD": 92.83
       },
-      "score": 2.9
+      "score": 4.5
     },
     "IHAK": {
       "name": "iShares Cybersecurity & Tech",
@@ -499,7 +499,7 @@
         "3M": 32.63,
         "YTD": 75.19
       },
-      "score": 2.9000000000000004
+      "score": 2.3
     },
     "WCLD": {
       "name": "WisdomTree Cloud Computing",
@@ -512,7 +512,7 @@
         "3M": 2.76,
         "YTD": 23.19
       },
-      "score": 25.400000000000002
+      "score": 21.099999999999998
     },
     "SKYY": {
       "name": "First Trust Cloud Computing",
@@ -525,7 +525,7 @@
         "3M": -5.55,
         "YTD": 19.02
       },
-      "score": 28.3
+      "score": 23.3
     },
     "CLOU": {
       "name": "Global X Cloud Computing",
@@ -538,7 +538,7 @@
         "3M": -4.78,
         "YTD": 19.76
       },
-      "score": 34.1
+      "score": 27.099999999999998
     },
     "IGV": {
       "name": "iShares Expanded Tech-Software",
@@ -546,12 +546,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": 7.61,
-        "1M": -0.4,
-        "3M": -4.39,
-        "YTD": -3.25
+        "1W": 3.26,
+        "1M": -2.75,
+        "3M": -3.69,
+        "YTD": -4.71
       },
-      "score": 27.4
+      "score": 35.3
     },
     "PSJ": {
       "name": "Invesco Dynamic Software",
@@ -564,7 +564,7 @@
         "3M": -15.6,
         "YTD": 31.65
       },
-      "score": 49.4
+      "score": 42.7
     },
     "DTCR": {
       "name": "Global X Data Center & Digital Infra",
@@ -577,7 +577,7 @@
         "3M": -13.96,
         "YTD": 13.93
       },
-      "score": 55.400000000000006
+      "score": 46.0
     },
     "VPN": {
       "name": "Global X Data Center REITs & Digital Infra",
@@ -590,7 +590,7 @@
         "3M": -13.96,
         "YTD": 13.93
       },
-      "score": 56.39999999999999
+      "score": 46.99999999999999
     },
     "SRVR": {
       "name": "Pacer Benchmark Data & Infrastructure",
@@ -603,7 +603,7 @@
         "3M": -11.1,
         "YTD": -5.38
       },
-      "score": 44.5
+      "score": 37.49999999999999
     },
     "URA": {
       "name": "Global X Uranium",
@@ -611,12 +611,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 12.92,
-        "1M": -5.33,
-        "3M": -31.53,
-        "YTD": -26.77
+        "1W": 3.77,
+        "1M": -7.43,
+        "3M": -34.28,
+        "YTD": -29.16
       },
-      "score": 51.49999999999999
+      "score": 60.8
     },
     "URNM": {
       "name": "Sprott Uranium Miners",
@@ -629,7 +629,7 @@
         "3M": -31.98,
         "YTD": -29.11
       },
-      "score": 56.8
+      "score": 47.199999999999996
     },
     "NLR": {
       "name": "VanEck Uranium and Nuclear",
@@ -642,7 +642,7 @@
         "3M": -27.9,
         "YTD": -30.81
       },
-      "score": 47.4
+      "score": 40.2
     },
     "URNJ": {
       "name": "Sprott Junior Uranium Miners",
@@ -655,7 +655,7 @@
         "3M": -39.44,
         "YTD": -37.78
       },
-      "score": 54.3
+      "score": 45.6
     },
     "NUKZ": {
       "name": "Range Nuclear Renaissance",
@@ -668,7 +668,7 @@
         "3M": -12.65,
         "YTD": -10.69
       },
-      "score": 28.3
+      "score": 23.3
     },
     "ICLN": {
       "name": "iShares Global Clean Energy",
@@ -676,12 +676,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 8.59,
-        "1M": -4.28,
-        "3M": -12.54,
-        "YTD": -6.15
+        "1W": 2.63,
+        "1M": -8.81,
+        "3M": -14.81,
+        "YTD": -7.86
       },
-      "score": 46.199999999999996
+      "score": 62.5
     },
     "QCLN": {
       "name": "First Trust Nasdaq Clean Edge Energy",
@@ -694,7 +694,7 @@
         "3M": -8.65,
         "YTD": 0.64
       },
-      "score": 26.1
+      "score": 21.6
     },
     "TAN": {
       "name": "Invesco Solar",
@@ -707,7 +707,7 @@
         "3M": -17.54,
         "YTD": -19.89
       },
-      "score": 59.4
+      "score": 55.8
     },
     "FAN": {
       "name": "First Trust Global Wind Energy",
@@ -720,7 +720,7 @@
         "3M": -6.23,
         "YTD": 8.16
       },
-      "score": 32.5
+      "score": 26.099999999999998
     },
     "PBW": {
       "name": "Invesco WilderHill Clean Energy",
@@ -733,7 +733,7 @@
         "3M": -23.34,
         "YTD": -20.83
       },
-      "score": 58.2
+      "score": 53.19999999999999
     },
     "ACES": {
       "name": "ALPS Clean Energy",
@@ -746,7 +746,7 @@
         "3M": -14.03,
         "YTD": -19.65
       },
-      "score": 48.5
+      "score": 41.199999999999996
     },
     "PAVE": {
       "name": "Global X U.S. Infrastructure Development",
@@ -754,12 +754,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 6.15,
-        "1M": -0.53,
-        "3M": -0.27,
-        "YTD": 14.12
+        "1W": 4.21,
+        "1M": 1.09,
+        "3M": -1.2,
+        "YTD": 14.04
       },
-      "score": 29.599999999999998
+      "score": 22.0
     },
     "IFRA": {
       "name": "iShares U.S. Infrastructure",
@@ -772,7 +772,7 @@
         "3M": 0.85,
         "YTD": 12.92
       },
-      "score": 24.9
+      "score": 19.9
     },
     "GRID": {
       "name": "First Trust Nasdaq Clean Edge Smart Grid",
@@ -785,7 +785,7 @@
         "3M": -7.24,
         "YTD": 7.62
       },
-      "score": 33.1
+      "score": 27.6
     },
     "NFRA": {
       "name": "FlexShares Global Infrastructure",
@@ -798,7 +798,7 @@
         "3M": -1.01,
         "YTD": 7.52
       },
-      "score": 27.6
+      "score": 25.599999999999998
     },
     "ITA": {
       "name": "iShares U.S. Aerospace & Defense",
@@ -806,12 +806,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 7.23,
-        "1M": 2.34,
-        "3M": -2.11,
-        "YTD": 3.04
+        "1W": 4.46,
+        "1M": 3.6,
+        "3M": -2.26,
+        "YTD": 2.71
       },
-      "score": 21.599999999999998
+      "score": 17.4
     },
     "PPA": {
       "name": "Invesco Aerospace & Defense",
@@ -824,7 +824,7 @@
         "3M": -0.74,
         "YTD": 4.92
       },
-      "score": 22.1
+      "score": 17.0
     },
     "XAR": {
       "name": "SPDR S&P Aerospace & Defense",
@@ -837,7 +837,7 @@
         "3M": -7.34,
         "YTD": -2.47
       },
-      "score": 22.999999999999996
+      "score": 20.3
     },
     "SHLD": {
       "name": "Global X Defense Tech",
@@ -845,12 +845,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 8.16,
-        "1M": -0.02,
-        "3M": -0.6,
-        "YTD": -2.19
+        "1W": 5.32,
+        "1M": 3.66,
+        "3M": 0.67,
+        "YTD": -2.15
       },
-      "score": 24.500000000000004
+      "score": 15.2
     },
     "ARKQ": {
       "name": "ARK Autonomous Tech & Robotics",
@@ -863,7 +863,7 @@
         "3M": -13.04,
         "YTD": -6.86
       },
-      "score": 39.4
+      "score": 33.2
     },
     "XBI": {
       "name": "SPDR S&P Biotech",
@@ -871,12 +871,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 5.12,
-        "1M": 6.23,
-        "3M": 0.15,
-        "YTD": 35.01
+        "1W": 3.31,
+        "1M": 2.92,
+        "3M": -0.04,
+        "YTD": 34.3
       },
-      "score": 18.5
+      "score": 19.599999999999998
     },
     "IBB": {
       "name": "iShares Biotechnology",
@@ -884,12 +884,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 3.93,
-        "1M": 5.28,
-        "3M": 6.09,
-        "YTD": 34.41
+        "1W": 3.37,
+        "1M": 2.65,
+        "3M": 7.12,
+        "YTD": 34.5
       },
-      "score": 19.5
+      "score": 19.599999999999998
     },
     "ARKG": {
       "name": "ARK Genomic Revolution",
@@ -897,12 +897,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": 12.16,
-        "1M": -7.19,
-        "3M": -2.65,
-        "YTD": 58.61
+        "1W": 7.39,
+        "1M": -9.68,
+        "3M": -4.79,
+        "YTD": 54.92
       },
-      "score": 53.5
+      "score": 57.099999999999994
     },
     "LABU": {
       "name": "Direxion Daily S&P Biotech Bull 3X",
@@ -910,12 +910,12 @@
       "priority": 3,
       "perfs": {
         "1D": null,
-        "1W": 16.06,
-        "1M": 13.14,
-        "3M": -10.78,
-        "YTD": 71.2
+        "1W": 9.5,
+        "1M": 2.06,
+        "3M": -12.37,
+        "YTD": 66.89
       },
-      "score": 9.399999999999999
+      "score": 17.6
     },
     "BBH": {
       "name": "VanEck Biotech",
@@ -928,7 +928,7 @@
         "3M": 9.53,
         "YTD": 41.05
       },
-      "score": 21.400000000000002
+      "score": 16.400000000000002
     },
     "DRIV": {
       "name": "Global X Autonomous & Electric Vehicles",
@@ -941,7 +941,7 @@
         "3M": -19.34,
         "YTD": -5.96
       },
-      "score": 47.8
+      "score": 39.9
     },
     "LIT": {
       "name": "Global X Lithium & Battery Tech",
@@ -949,12 +949,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 8.63,
-        "1M": -4.46,
-        "3M": -22.88,
+        "1W": 3.89,
+        "1M": -7.21,
+        "3M": -22.59,
         "YTD": -11.47
       },
-      "score": 48.8
+      "score": 58.300000000000004
     },
     "IDRV": {
       "name": "iShares Self-Driving EV and Tech",
@@ -967,7 +967,7 @@
         "3M": -21.04,
         "YTD": -23.54
       },
-      "score": 56.699999999999996
+      "score": 47.9
     },
     "KARS": {
       "name": "KraneShares Electric Vehicles",
@@ -980,7 +980,7 @@
         "3M": -20.5,
         "YTD": -21.52
       },
-      "score": 62.39999999999999
+      "score": 51.0
     },
     "BATT": {
       "name": "Amplify Lithium & Battery Technology",
@@ -988,12 +988,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": 10.05,
-        "1M": -6.28,
-        "3M": -23.95,
-        "YTD": -13.48
+        "1W": 6.23,
+        "1M": -8.16,
+        "3M": -23.21,
+        "YTD": -13.55
       },
-      "score": 58.699999999999996
+      "score": 59.0
     },
     "FINX": {
       "name": "Global X FinTech",
@@ -1006,7 +1006,7 @@
         "3M": -19.21,
         "YTD": -23.37
       },
-      "score": 67.1
+      "score": 59.39999999999999
     },
     "ARKF": {
       "name": "ARK Fintech Innovation",
@@ -1019,7 +1019,7 @@
         "3M": -17.49,
         "YTD": -17.49
       },
-      "score": 64.89999999999999
+      "score": 56.199999999999996
     },
     "IPAY": {
       "name": "Amplify CrowdBureau Online Payment Tech",
@@ -1032,7 +1032,7 @@
         "3M": -6.91,
         "YTD": -7.05
       },
-      "score": 45.8
+      "score": 41.0
     },
     "XME": {
       "name": "SPDR S&P Metals & Mining",
@@ -1040,12 +1040,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 7.47,
-        "1M": -5.72,
-        "3M": -22.93,
-        "YTD": -11.95
+        "1W": 1.07,
+        "1M": -6.61,
+        "3M": -24.59,
+        "YTD": -13.67
       },
-      "score": 58.0
+      "score": 58.3
     },
     "PICK": {
       "name": "iShares MSCI Global Metals & Mining",
@@ -1058,7 +1058,7 @@
         "3M": -21.2,
         "YTD": 0.04
       },
-      "score": 59.699999999999996
+      "score": 48.4
     },
     "REMX": {
       "name": "VanEck Rare Earth/Strategic Metals",
@@ -1066,12 +1066,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 12.17,
-        "1M": -1.21,
-        "3M": -35.38,
-        "YTD": -33.54
+        "1W": 3.01,
+        "1M": -9.56,
+        "3M": -38.16,
+        "YTD": -36.71
       },
-      "score": 32.0
+      "score": 67.1
     },
     "COPX": {
       "name": "Global X Copper Miners",
@@ -1079,12 +1079,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 9.77,
-        "1M": -10.21,
-        "3M": -29.44,
-        "YTD": -10.31
+        "1W": 1.32,
+        "1M": -16.64,
+        "3M": -31.45,
+        "YTD": -13.43
       },
-      "score": 64.8
+      "score": 70.4
     },
     "GDX": {
       "name": "VanEck Gold Miners",
@@ -1092,12 +1092,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": 9.72,
-        "1M": 4.47,
-        "3M": -20.12,
-        "YTD": -5.48
+        "1W": -0.08,
+        "1M": -6.47,
+        "3M": -20.3,
+        "YTD": -7.76
       },
-      "score": 19.8
+      "score": 57.6
     },
     "GDXJ": {
       "name": "VanEck Junior Gold Miners",
@@ -1105,12 +1105,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": 11.37,
-        "1M": 2.67,
-        "3M": -26.22,
-        "YTD": -14.19
+        "1W": -0.13,
+        "1M": -9.15,
+        "3M": -26.61,
+        "YTD": -16.77
       },
-      "score": 20.099999999999998
+      "score": 67.1
     },
     "SIL": {
       "name": "Global X Silver Miners",
@@ -1118,12 +1118,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": 10.59,
-        "1M": 1.56,
-        "3M": -28.59,
-        "YTD": -13.34
+        "1W": -0.63,
+        "1M": -10.54,
+        "3M": -29.62,
+        "YTD": -16.33
       },
-      "score": 22.5
+      "score": 70.3
     },
     "MTUM": {
       "name": "iShares MSCI USA Momentum Factor",
@@ -1136,7 +1136,7 @@
         "3M": -9.29,
         "YTD": 8.51
       },
-      "score": 33.199999999999996
+      "score": 27.899999999999995
     },
     "PDP": {
       "name": "Invesco Dorsey Wright Momentum",
@@ -1149,7 +1149,7 @@
         "3M": -1.77,
         "YTD": 12.93
       },
-      "score": 26.900000000000002
+      "score": 22.1
     },
     "QMOM": {
       "name": "Alpha Architect U.S. Quantitative Momentum",
@@ -1162,7 +1162,7 @@
         "3M": -6.83,
         "YTD": 4.67
       },
-      "score": 38.1
+      "score": 31.0
     },
     "IBIT": {
       "name": "iShares Bitcoin Trust",
@@ -1170,12 +1170,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": -12.91,
-        "1M": -32.64,
-        "3M": -35.99,
-        "YTD": -40.24
+        "1W": -14.59,
+        "1M": -36.2,
+        "3M": -36.06,
+        "YTD": -41.75
       },
-      "score": 75.6
+      "score": 75.8
     },
     "FBTC": {
       "name": "Fidelity Wise Origin Bitcoin Fund",
@@ -1183,12 +1183,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": -13.01,
-        "1M": -32.71,
-        "3M": -36.05,
-        "YTD": -40.26
+        "1W": -14.42,
+        "1M": -36.06,
+        "3M": -35.89,
+        "YTD": -41.62
       },
-      "score": 76.6
+      "score": 74.6
     },
     "GBTC": {
       "name": "Grayscale Bitcoin Trust",
@@ -1196,12 +1196,12 @@
       "priority": 1,
       "perfs": {
         "1D": null,
-        "1W": -12.86,
-        "1M": -32.63,
-        "3M": -36.05,
-        "YTD": -40.84
+        "1W": -14.57,
+        "1M": -36.24,
+        "3M": -36.19,
+        "YTD": -42.38
       },
-      "score": 74.9
+      "score": 76.39999999999999
     },
     "ETHA": {
       "name": "iShares Ethereum Trust",
@@ -1209,12 +1209,12 @@
       "priority": 2,
       "perfs": {
         "1D": null,
-        "1W": -4.51,
-        "1M": -29.61,
-        "3M": -36.12,
-        "YTD": -45.83
+        "1W": -6.38,
+        "1M": -35.42,
+        "3M": -36.38,
+        "YTD": -47.47
       },
-      "score": 74.1
+      "score": 74.0
     },
     "BKCH": {
       "name": "Global X Blockchain",
@@ -1227,7 +1227,7 @@
         "3M": -47.42,
         "YTD": -38.57
       },
-      "score": 67.0
+      "score": 64.8
     }
   }
 }
