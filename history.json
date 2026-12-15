@@ -1,586 +1,5 @@
 [
   {
-    "date": "2026-06-26",
-    "scores": {
-      "Advertising Agencies": {
-        "c": 112.39999999999999,
-        "t": "advertisingagencies"
-      },
-      "Aerospace & Defense": {
-        "c": 103.0,
-        "t": "aerospacedefense"
-      },
-      "Agricultural Inputs": {
-        "c": 100.39999999999999,
-        "t": "agriculturalinputs"
-      },
-      "Airlines": {
-        "c": 4.9,
-        "t": "airlines"
-      },
-      "Airports & Air Services": {
-        "c": 108.5,
-        "t": "airportsairservices"
-      },
-      "Aluminum": {
-        "c": 136.79999999999998,
-        "t": "aluminum"
-      },
-      "Apparel Manufacturing": {
-        "c": 89.1,
-        "t": "apparelmanufacturing"
-      },
-      "Apparel Retail": {
-        "c": 104.3,
-        "t": "apparelretail"
-      },
-      "Asset Management": {
-        "c": 109.3,
-        "t": "assetmanagement"
-      },
-      "Auto & Truck Dealerships": {
-        "c": 98.49999999999999,
-        "t": "autotruckdealerships"
-      },
-      "Auto Manufacturers": {
-        "c": 129.39999999999998,
-        "t": "automanufacturers"
-      },
-      "Auto Parts": {
-        "c": 87.6,
-        "t": "autoparts"
-      },
-      "Banks - Diversified": {
-        "c": 39.8,
-        "t": "banksdiversified"
-      },
-      "Banks - Regional": {
-        "c": 36.4,
-        "t": "banksregional"
-      },
-      "Beverages - Brewers": {
-        "c": 58.3,
-        "t": "beveragesbrewers"
-      },
-      "Beverages - Non-Alcoholic": {
-        "c": 64.7,
-        "t": "beveragesnonalcoholic"
-      },
-      "Beverages - Wineries & Distilleries": {
-        "c": 76.1,
-        "t": "beverageswineriesdistilleries"
-      },
-      "Biotechnology": {
-        "c": 19.9,
-        "t": "biotechnology"
-      },
-      "Broadcasting": {
-        "c": 113.7,
-        "t": "broadcasting"
-      },
-      "Building Materials": {
-        "c": 40.7,
-        "t": "buildingmaterials"
-      },
-      "Building Products & Equipment": {
-        "c": 44.800000000000004,
-        "t": "buildingproductsequipment"
-      },
-      "Business Equipment & Supplies": {
-        "c": 36.9,
-        "t": "businessequipmentsupplies"
-      },
-      "Capital Markets": {
-        "c": 69.3,
-        "t": "capitalmarkets"
-      },
-      "Chemicals": {
-        "c": 138.4,
-        "t": "chemicals"
-      },
-      "Coking Coal": {
-        "c": 140.29999999999998,
-        "t": "cokingcoal"
-      },
-      "Communication Equipment": {
-        "c": 112.69999999999999,
-        "t": "communicationequipment"
-      },
-      "Computer Hardware": {
-        "c": 40.4,
-        "t": "computerhardware"
-      },
-      "Confectioners": {
-        "c": 97.0,
-        "t": "confectioners"
-      },
-      "Conglomerates": {
-        "c": 69.10000000000001,
-        "t": "conglomerates"
-      },
-      "Consulting Services": {
-        "c": 92.6,
-        "t": "consultingservices"
-      },
-      "Consumer Electronics": {
-        "c": 116.9,
-        "t": "consumerelectronics"
-      },
-      "Copper": {
-        "c": 115.5,
-        "t": "copper"
-      },
-      "Credit Services": {
-        "c": 51.599999999999994,
-        "t": "creditservices"
-      },
-      "Department Stores": {
-        "c": 9.4,
-        "t": "departmentstores"
-      },
-      "Diagnostics & Research": {
-        "c": 7.7,
-        "t": "diagnosticsresearch"
-      },
-      "Discount Stores": {
-        "c": 97.5,
-        "t": "discountstores"
-      },
-      "Drug Manufacturers - General": {
-        "c": 23.8,
-        "t": "drugmanufacturersgeneral"
-      },
-      "Drug Manufacturers - Specialty & Generic": {
-        "c": 77.5,
-        "t": "drugmanufacturersspecialtygeneric"
-      },
-      "Education & Training Services": {
-        "c": 73.8,
-        "t": "educationtrainingservices"
-      },
-      "Electrical Equipment & Parts": {
-        "c": 107.39999999999999,
-        "t": "electricalequipmentparts"
-      },
-      "Electronic Components": {
-        "c": 40.0,
-        "t": "electroniccomponents"
-      },
-      "Electronic Gaming & Multimedia": {
-        "c": 67.8,
-        "t": "electronicgamingmultimedia"
-      },
-      "Electronics & Computer Distribution": {
-        "c": 55.39999999999999,
-        "t": "electronicscomputerdistribution"
-      },
-      "Engineering & Construction": {
-        "c": 84.8,
-        "t": "engineeringconstruction"
-      },
-      "Entertainment": {
-        "c": 120.6,
-        "t": "entertainment"
-      },
-      "Farm & Heavy Construction Machinery": {
-        "c": 23.900000000000002,
-        "t": "farmheavyconstructionmachinery"
-      },
-      "Farm Products": {
-        "c": 104.10000000000001,
-        "t": "farmproducts"
-      },
-      "Financial Conglomerates": {
-        "c": 83.4,
-        "t": "financialconglomerates"
-      },
-      "Financial Data & Stock Exchanges": {
-        "c": 130.5,
-        "t": "financialdatastockexchanges"
-      },
-      "Food Distribution": {
-        "c": 19.0,
-        "t": "fooddistribution"
-      },
-      "Footwear & Accessories": {
-        "c": 123.39999999999999,
-        "t": "footwearaccessories"
-      },
-      "Furnishings, Fixtures & Appliances": {
-        "c": 12.6,
-        "t": "furnishingsfixturesappliances"
-      },
-      "Gambling": {
-        "c": 45.6,
-        "t": "gambling"
-      },
-      "Gold": {
-        "c": 133.2,
-        "t": "gold"
-      },
-      "Grocery Stores": {
-        "c": 115.3,
-        "t": "grocerystores"
-      },
-      "Health Information Services": {
-        "c": 10.5,
-        "t": "healthinformationservices"
-      },
-      "Healthcare Plans": {
-        "c": 15.2,
-        "t": "healthcareplans"
-      },
-      "Home Improvement Retail": {
-        "c": 35.5,
-        "t": "homeimprovementretail"
-      },
-      "Household & Personal Products": {
-        "c": 66.39999999999999,
-        "t": "householdpersonalproducts"
-      },
-      "Industrial Distribution": {
-        "c": 50.599999999999994,
-        "t": "industrialdistribution"
-      },
-      "Information Technology Services": {
-        "c": 100.89999999999999,
-        "t": "informationtechnologyservices"
-      },
-      "Insurance - Diversified": {
-        "c": 58.19999999999999,
-        "t": "insurancediversified"
-      },
-      "Insurance - Life": {
-        "c": 59.8,
-        "t": "insurancelife"
-      },
-      "Insurance - Property & Casualty": {
-        "c": 20.9,
-        "t": "insurancepropertycasualty"
-      },
-      "Insurance - Reinsurance": {
-        "c": 39.5,
-        "t": "insurancereinsurance"
-      },
-      "Insurance - Specialty": {
-        "c": 37.6,
-        "t": "insurancespecialty"
-      },
-      "Insurance Brokers": {
-        "c": 37.1,
-        "t": "insurancebrokers"
-      },
-      "Integrated Freight & Logistics": {
-        "c": 74.69999999999999,
-        "t": "integratedfreightlogistics"
-      },
-      "Internet Content & Information": {
-        "c": 127.1,
-        "t": "internetcontentinformation"
-      },
-      "Internet Retail": {
-        "c": 129.3,
-        "t": "internetretail"
-      },
-      "Leisure": {
-        "c": 57.39999999999999,
-        "t": "leisure"
-      },
-      "Lodging": {
-        "c": 86.39999999999999,
-        "t": "lodging"
-      },
-      "Lumber & Wood Production": {
-        "c": 25.1,
-        "t": "lumberwoodproduction"
-      },
-      "Luxury Goods": {
-        "c": 51.4,
-        "t": "luxurygoods"
-      },
-      "Marine Shipping": {
-        "c": 103.8,
-        "t": "marineshipping"
-      },
-      "Medical Care Facilities": {
-        "c": 47.8,
-        "t": "medicalcarefacilities"
-      },
-      "Medical Devices": {
-        "c": 47.5,
-        "t": "medicaldevices"
-      },
-      "Medical Distribution": {
-        "c": 38.1,
-        "t": "medicaldistribution"
-      },
-      "Medical Instruments & Supplies": {
-        "c": 57.6,
-        "t": "medicalinstrumentssupplies"
-      },
-      "Metal Fabrication": {
-        "c": 31.5,
-        "t": "metalfabrication"
-      },
-      "Mortgage Finance": {
-        "c": 63.0,
-        "t": "mortgagefinance"
-      },
-      "Oil & Gas Drilling": {
-        "c": 139.3,
-        "t": "oilgasdrilling"
-      },
-      "Oil & Gas E&P": {
-        "c": 117.69999999999999,
-        "t": "oilgasep"
-      },
-      "Oil & Gas Equipment & Services": {
-        "c": 124.3,
-        "t": "oilgasequipmentservices"
-      },
-      "Oil & Gas Integrated": {
-        "c": 124.6,
-        "t": "oilgasintegrated"
-      },
-      "Oil & Gas Midstream": {
-        "c": 73.3,
-        "t": "oilgasmidstream"
-      },
-      "Oil & Gas Refining & Marketing": {
-        "c": 59.1,
-        "t": "oilgasrefiningmarketing"
-      },
-      "Other Industrial Metals & Mining": {
-        "c": 122.2,
-        "t": "otherindustrialmetalsmining"
-      },
-      "Other Precious Metals & Mining": {
-        "c": 132.9,
-        "t": "otherpreciousmetalsmining"
-      },
-      "Packaged Foods": {
-        "c": 51.9,
-        "t": "packagedfoods"
-      },
-      "Packaging & Containers": {
-        "c": 15.5,
-        "t": "packagingcontainers"
-      },
-      "Paper & Paper Products": {
-        "c": 119.69999999999999,
-        "t": "paperpaperproducts"
-      },
-      "Personal Services": {
-        "c": 104.1,
-        "t": "personalservices"
-      },
-      "Pharmaceutical Retailers": {
-        "c": 125.7,
-        "t": "pharmaceuticalretailers"
-      },
-      "Pollution & Treatment Controls": {
-        "c": 58.199999999999996,
-        "t": "pollutiontreatmentcontrols"
-      },
-      "Publishing": {
-        "c": 79.49999999999999,
-        "t": "publishing"
-      },
-      "Railroads": {
-        "c": 75.99999999999999,
-        "t": "railroads"
-      },
-      "Real Estate - Development": {
-        "c": 23.8,
-        "t": "realestatedevelopment"
-      },
-      "Real Estate - Diversified": {
-        "c": 29.299999999999997,
-        "t": "realestatediversified"
-      },
-      "Real Estate Services": {
-        "c": 66.0,
-        "t": "realestateservices"
-      },
-      "Recreational Vehicles": {
-        "c": 62.7,
-        "t": "recreationalvehicles"
-      },
-      "REIT - Diversified": {
-        "c": 83.6,
-        "t": "reitdiversified"
-      },
-      "REIT - Healthcare Facilities": {
-        "c": 39.300000000000004,
-        "t": "reithealthcarefacilities"
-      },
-      "REIT - Hotel & Motel": {
-        "c": 21.8,
-        "t": "reithotelmotel"
-      },
-      "REIT - Industrial": {
-        "c": 76.29999999999998,
-        "t": "reitindustrial"
-      },
-      "REIT - Mortgage": {
-        "c": 67.89999999999999,
-        "t": "reitmortgage"
-      },
-      "REIT - Office": {
-        "c": 16.0,
-        "t": "reitoffice"
-      },
-      "REIT - Residential": {
-        "c": 41.49999999999999,
-        "t": "reitresidential"
-      },
-      "REIT - Retail": {
-        "c": 34.6,
-        "t": "reitretail"
-      },
-      "REIT - Specialty": {
-        "c": 79.69999999999999,
-        "t": "reitspecialty"
-      },
-      "Rental & Leasing Services": {
-        "c": 42.0,
-        "t": "rentalleasingservices"
-      },
-      "Residential Construction": {
-        "c": 10.6,
-        "t": "residentialconstruction"
-      },
-      "Resorts & Casinos": {
-        "c": 69.1,
-        "t": "resortscasinos"
-      },
-      "Restaurants": {
-        "c": 82.1,
-        "t": "restaurants"
-      },
-      "Scientific & Technical Instruments": {
-        "c": 79.8,
-        "t": "scientifictechnicalinstruments"
-      },
-      "Security & Protection Services": {
-        "c": 52.1,
-        "t": "securityprotectionservices"
-      },
-      "Semiconductor Equipment & Materials": {
-        "c": 23.9,
-        "t": "semiconductorequipmentmaterials"
-      },
-      "Semiconductors": {
-        "c": 98.39999999999999,
-        "t": "semiconductors"
-      },
-      "Shell Companies": {
-        "c": 94.09999999999998,
-        "t": "shellcompanies"
-      },
-      "Silver": {
-        "c": 126.69999999999999,
-        "t": "silver"
-      },
-      "Software - Application": {
-        "c": 88.39999999999999,
-        "t": "softwareapplication"
-      },
-      "Software - Infrastructure": {
-        "c": 112.5,
-        "t": "softwareinfrastructure"
-      },
-      "Solar": {
-        "c": 135.5,
-        "t": "solar"
-      },
-      "Specialty Business Services": {
-        "c": 83.3,
-        "t": "specialtybusinessservices"
-      },
-      "Specialty Chemicals": {
-        "c": 76.79999999999998,
-        "t": "specialtychemicals"
-      },
-      "Specialty Industrial Machinery": {
-        "c": 63.400000000000006,
-        "t": "specialtyindustrialmachinery"
-      },
-      "Specialty Retail": {
-        "c": 54.199999999999996,
-        "t": "specialtyretail"
-      },
-      "Staffing & Employment Services": {
-        "c": 5.999999999999999,
-        "t": "staffingemploymentservices"
-      },
-      "Steel": {
-        "c": 113.4,
-        "t": "steel"
-      },
-      "Telecom Services": {
-        "c": 106.4,
-        "t": "telecomservices"
-      },
-      "Textile Manufacturing": {
-        "c": 3.5,
-        "t": "textilemanufacturing"
-      },
-      "Thermal Coal": {
-        "c": 115.6,
-        "t": "thermalcoal"
-      },
-      "Tobacco": {
-        "c": 72.49999999999999,
-        "t": "tobacco"
-      },
-      "Tools & Accessories": {
-        "c": 35.89999999999999,
-        "t": "toolsaccessories"
-      },
-      "Travel Services": {
-        "c": 31.4,
-        "t": "travelservices"
-      },
-      "Trucking": {
-        "c": 81.8,
-        "t": "trucking"
-      },
-      "Uranium": {
-        "c": 120.0,
-        "t": "uranium"
-      },
-      "Utilities - Diversified": {
-        "c": 71.6,
-        "t": "utilitiesdiversified"
-      },
-      "Utilities - Independent Power Producers": {
-        "c": 104.8,
-        "t": "utilitiesindependentpowerproducers"
-      },
-      "Utilities - Regulated Electric": {
-        "c": 58.0,
-        "t": "utilitiesregulatedelectric"
-      },
-      "Utilities - Regulated Gas": {
-        "c": 74.4,
-        "t": "utilitiesregulatedgas"
-      },
-      "Utilities - Regulated Water": {
-        "c": 50.9,
-        "t": "utilitiesregulatedwater"
-      },
-      "Utilities - Renewable": {
-        "c": 108.89999999999999,
-        "t": "utilitiesrenewable"
-      },
-      "Waste Management": {
-        "c": 36.599999999999994,
-        "t": "wastemanagement"
-      }
-    }
-  },
-  {
     "date": "2026-06-29",
     "scores": {
       "Advertising Agencies": {
@@ -69675,6 +69094,587 @@
       },
       "Waste Management": {
         "c": 45.9,
+        "t": "wastemanagement"
+      }
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "scores": {
+      "Advertising Agencies": {
+        "c": 8.1,
+        "t": "advertisingagencies"
+      },
+      "Aerospace & Defense": {
+        "c": 11.3,
+        "t": "aerospacedefense"
+      },
+      "Agricultural Inputs": {
+        "c": 92.99999999999999,
+        "t": "agriculturalinputs"
+      },
+      "Airlines": {
+        "c": 21.4,
+        "t": "airlines"
+      },
+      "Airports & Air Services": {
+        "c": 94.29999999999998,
+        "t": "airportsairservices"
+      },
+      "Aluminum": {
+        "c": 127.2,
+        "t": "aluminum"
+      },
+      "Apparel Manufacturing": {
+        "c": 81.49999999999999,
+        "t": "apparelmanufacturing"
+      },
+      "Apparel Retail": {
+        "c": 59.0,
+        "t": "apparelretail"
+      },
+      "Asset Management": {
+        "c": 115.2,
+        "t": "assetmanagement"
+      },
+      "Auto & Truck Dealerships": {
+        "c": 13.7,
+        "t": "autotruckdealerships"
+      },
+      "Auto Manufacturers": {
+        "c": 49.8,
+        "t": "automanufacturers"
+      },
+      "Auto Parts": {
+        "c": 81.89999999999999,
+        "t": "autoparts"
+      },
+      "Banks - Diversified": {
+        "c": 132.3,
+        "t": "banksdiversified"
+      },
+      "Banks - Regional": {
+        "c": 119.19999999999999,
+        "t": "banksregional"
+      },
+      "Beverages - Brewers": {
+        "c": 88.69999999999999,
+        "t": "beveragesbrewers"
+      },
+      "Beverages - Non-Alcoholic": {
+        "c": 66.6,
+        "t": "beveragesnonalcoholic"
+      },
+      "Beverages - Wineries & Distilleries": {
+        "c": 44.099999999999994,
+        "t": "beverageswineriesdistilleries"
+      },
+      "Biotechnology": {
+        "c": 18.1,
+        "t": "biotechnology"
+      },
+      "Broadcasting": {
+        "c": 63.5,
+        "t": "broadcasting"
+      },
+      "Building Materials": {
+        "c": 39.1,
+        "t": "buildingmaterials"
+      },
+      "Building Products & Equipment": {
+        "c": 46.0,
+        "t": "buildingproductsequipment"
+      },
+      "Business Equipment & Supplies": {
+        "c": 76.0,
+        "t": "businessequipmentsupplies"
+      },
+      "Capital Markets": {
+        "c": 126.8,
+        "t": "capitalmarkets"
+      },
+      "Chemicals": {
+        "c": 139.6,
+        "t": "chemicals"
+      },
+      "Coking Coal": {
+        "c": 93.2,
+        "t": "cokingcoal"
+      },
+      "Communication Equipment": {
+        "c": 13.4,
+        "t": "communicationequipment"
+      },
+      "Computer Hardware": {
+        "c": 59.6,
+        "t": "computerhardware"
+      },
+      "Confectioners": {
+        "c": 72.8,
+        "t": "confectioners"
+      },
+      "Conglomerates": {
+        "c": 46.49999999999999,
+        "t": "conglomerates"
+      },
+      "Consulting Services": {
+        "c": 26.599999999999998,
+        "t": "consultingservices"
+      },
+      "Consumer Electronics": {
+        "c": 97.5,
+        "t": "consumerelectronics"
+      },
+      "Copper": {
+        "c": 140.2,
+        "t": "copper"
+      },
+      "Credit Services": {
+        "c": 52.699999999999996,
+        "t": "creditservices"
+      },
+      "Department Stores": {
+        "c": 137.4,
+        "t": "departmentstores"
+      },
+      "Diagnostics & Research": {
+        "c": 54.6,
+        "t": "diagnosticsresearch"
+      },
+      "Discount Stores": {
+        "c": 58.1,
+        "t": "discountstores"
+      },
+      "Drug Manufacturers - General": {
+        "c": 73.5,
+        "t": "drugmanufacturersgeneral"
+      },
+      "Drug Manufacturers - Specialty & Generic": {
+        "c": 31.3,
+        "t": "drugmanufacturersspecialtygeneric"
+      },
+      "Education & Training Services": {
+        "c": 46.5,
+        "t": "educationtrainingservices"
+      },
+      "Electrical Equipment & Parts": {
+        "c": 91.2,
+        "t": "electricalequipmentparts"
+      },
+      "Electronic Components": {
+        "c": 95.69999999999999,
+        "t": "electroniccomponents"
+      },
+      "Electronic Gaming & Multimedia": {
+        "c": 21.099999999999998,
+        "t": "electronicgamingmultimedia"
+      },
+      "Electronics & Computer Distribution": {
+        "c": 104.60000000000001,
+        "t": "electronicscomputerdistribution"
+      },
+      "Engineering & Construction": {
+        "c": 36.3,
+        "t": "engineeringconstruction"
+      },
+      "Entertainment": {
+        "c": 18.6,
+        "t": "entertainment"
+      },
+      "Farm & Heavy Construction Machinery": {
+        "c": 105.1,
+        "t": "farmheavyconstructionmachinery"
+      },
+      "Farm Products": {
+        "c": 94.99999999999999,
+        "t": "farmproducts"
+      },
+      "Financial Conglomerates": {
+        "c": 79.10000000000001,
+        "t": "financialconglomerates"
+      },
+      "Financial Data & Stock Exchanges": {
+        "c": 74.10000000000001,
+        "t": "financialdatastockexchanges"
+      },
+      "Food Distribution": {
+        "c": 23.099999999999998,
+        "t": "fooddistribution"
+      },
+      "Footwear & Accessories": {
+        "c": 121.1,
+        "t": "footwearaccessories"
+      },
+      "Furnishings, Fixtures & Appliances": {
+        "c": 31.0,
+        "t": "furnishingsfixturesappliances"
+      },
+      "Gambling": {
+        "c": 113.89999999999999,
+        "t": "gambling"
+      },
+      "Gold": {
+        "c": 88.1,
+        "t": "gold"
+      },
+      "Grocery Stores": {
+        "c": 97.0,
+        "t": "grocerystores"
+      },
+      "Health Information Services": {
+        "c": 99.89999999999999,
+        "t": "healthinformationservices"
+      },
+      "Healthcare Plans": {
+        "c": 129.3,
+        "t": "healthcareplans"
+      },
+      "Home Improvement Retail": {
+        "c": 49.199999999999996,
+        "t": "homeimprovementretail"
+      },
+      "Household & Personal Products": {
+        "c": 29.299999999999997,
+        "t": "householdpersonalproducts"
+      },
+      "Industrial Distribution": {
+        "c": 79.89999999999999,
+        "t": "industrialdistribution"
+      },
+      "Information Technology Services": {
+        "c": 48.599999999999994,
+        "t": "informationtechnologyservices"
+      },
+      "Insurance - Diversified": {
+        "c": 85.19999999999999,
+        "t": "insurancediversified"
+      },
+      "Insurance - Life": {
+        "c": 130.4,
+        "t": "insurancelife"
+      },
+      "Insurance - Property & Casualty": {
+        "c": 95.0,
+        "t": "insurancepropertycasualty"
+      },
+      "Insurance - Reinsurance": {
+        "c": 113.0,
+        "t": "insurancereinsurance"
+      },
+      "Insurance - Specialty": {
+        "c": 92.10000000000001,
+        "t": "insurancespecialty"
+      },
+      "Insurance Brokers": {
+        "c": 51.6,
+        "t": "insurancebrokers"
+      },
+      "Integrated Freight & Logistics": {
+        "c": 70.9,
+        "t": "integratedfreightlogistics"
+      },
+      "Internet Content & Information": {
+        "c": 76.3,
+        "t": "internetcontentinformation"
+      },
+      "Internet Retail": {
+        "c": 50.89999999999999,
+        "t": "internetretail"
+      },
+      "Leisure": {
+        "c": 52.199999999999996,
+        "t": "leisure"
+      },
+      "Lodging": {
+        "c": 49.2,
+        "t": "lodging"
+      },
+      "Lumber & Wood Production": {
+        "c": 94.1,
+        "t": "lumberwoodproduction"
+      },
+      "Luxury Goods": {
+        "c": 91.5,
+        "t": "luxurygoods"
+      },
+      "Marine Shipping": {
+        "c": 95.7,
+        "t": "marineshipping"
+      },
+      "Medical Care Facilities": {
+        "c": 48.39999999999999,
+        "t": "medicalcarefacilities"
+      },
+      "Medical Devices": {
+        "c": 50.5,
+        "t": "medicaldevices"
+      },
+      "Medical Distribution": {
+        "c": 47.5,
+        "t": "medicaldistribution"
+      },
+      "Medical Instruments & Supplies": {
+        "c": 61.4,
+        "t": "medicalinstrumentssupplies"
+      },
+      "Metal Fabrication": {
+        "c": 20.5,
+        "t": "metalfabrication"
+      },
+      "Mortgage Finance": {
+        "c": 2.3000000000000003,
+        "t": "mortgagefinance"
+      },
+      "Oil & Gas Drilling": {
+        "c": 135.29999999999998,
+        "t": "oilgasdrilling"
+      },
+      "Oil & Gas E&P": {
+        "c": 130.89999999999998,
+        "t": "oilgasep"
+      },
+      "Oil & Gas Equipment & Services": {
+        "c": 131.4,
+        "t": "oilgasequipmentservices"
+      },
+      "Oil & Gas Integrated": {
+        "c": 125.1,
+        "t": "oilgasintegrated"
+      },
+      "Oil & Gas Midstream": {
+        "c": 58.6,
+        "t": "oilgasmidstream"
+      },
+      "Oil & Gas Refining & Marketing": {
+        "c": 135.29999999999998,
+        "t": "oilgasrefiningmarketing"
+      },
+      "Other Industrial Metals & Mining": {
+        "c": 118.29999999999998,
+        "t": "otherindustrialmetalsmining"
+      },
+      "Other Precious Metals & Mining": {
+        "c": 121.3,
+        "t": "otherpreciousmetalsmining"
+      },
+      "Packaged Foods": {
+        "c": 66.8,
+        "t": "packagedfoods"
+      },
+      "Packaging & Containers": {
+        "c": 71.8,
+        "t": "packagingcontainers"
+      },
+      "Paper & Paper Products": {
+        "c": 124.89999999999999,
+        "t": "paperpaperproducts"
+      },
+      "Personal Services": {
+        "c": 79.5,
+        "t": "personalservices"
+      },
+      "Pharmaceutical Retailers": {
+        "c": 106.9,
+        "t": "pharmaceuticalretailers"
+      },
+      "Pollution & Treatment Controls": {
+        "c": 38.4,
+        "t": "pollutiontreatmentcontrols"
+      },
+      "Publishing": {
+        "c": 31.0,
+        "t": "publishing"
+      },
+      "Railroads": {
+        "c": 80.8,
+        "t": "railroads"
+      },
+      "Real Estate - Development": {
+        "c": 111.5,
+        "t": "realestatedevelopment"
+      },
+      "Real Estate - Diversified": {
+        "c": 103.30000000000001,
+        "t": "realestatediversified"
+      },
+      "Real Estate Services": {
+        "c": 42.699999999999996,
+        "t": "realestateservices"
+      },
+      "Recreational Vehicles": {
+        "c": 119.89999999999999,
+        "t": "recreationalvehicles"
+      },
+      "REIT - Diversified": {
+        "c": 32.7,
+        "t": "reitdiversified"
+      },
+      "REIT - Healthcare Facilities": {
+        "c": 10.899999999999999,
+        "t": "reithealthcarefacilities"
+      },
+      "REIT - Hotel & Motel": {
+        "c": 55.8,
+        "t": "reithotelmotel"
+      },
+      "REIT - Industrial": {
+        "c": 37.6,
+        "t": "reitindustrial"
+      },
+      "REIT - Mortgage": {
+        "c": 32.1,
+        "t": "reitmortgage"
+      },
+      "REIT - Office": {
+        "c": 45.900000000000006,
+        "t": "reitoffice"
+      },
+      "REIT - Residential": {
+        "c": 17.3,
+        "t": "reitresidential"
+      },
+      "REIT - Retail": {
+        "c": 35.3,
+        "t": "reitretail"
+      },
+      "REIT - Specialty": {
+        "c": 53.3,
+        "t": "reitspecialty"
+      },
+      "Rental & Leasing Services": {
+        "c": 83.0,
+        "t": "rentalleasingservices"
+      },
+      "Residential Construction": {
+        "c": 101.19999999999999,
+        "t": "residentialconstruction"
+      },
+      "Resorts & Casinos": {
+        "c": 55.8,
+        "t": "resortscasinos"
+      },
+      "Restaurants": {
+        "c": 14.700000000000001,
+        "t": "restaurants"
+      },
+      "Scientific & Technical Instruments": {
+        "c": 20.6,
+        "t": "scientifictechnicalinstruments"
+      },
+      "Security & Protection Services": {
+        "c": 22.599999999999998,
+        "t": "securityprotectionservices"
+      },
+      "Semiconductor Equipment & Materials": {
+        "c": 126.69999999999999,
+        "t": "semiconductorequipmentmaterials"
+      },
+      "Semiconductors": {
+        "c": 112.39999999999999,
+        "t": "semiconductors"
+      },
+      "Shell Companies": {
+        "c": 19.7,
+        "t": "shellcompanies"
+      },
+      "Silver": {
+        "c": 121.8,
+        "t": "silver"
+      },
+      "Software - Application": {
+        "c": 42.2,
+        "t": "softwareapplication"
+      },
+      "Software - Infrastructure": {
+        "c": 112.29999999999998,
+        "t": "softwareinfrastructure"
+      },
+      "Solar": {
+        "c": 117.49999999999999,
+        "t": "solar"
+      },
+      "Specialty Business Services": {
+        "c": 35.9,
+        "t": "specialtybusinessservices"
+      },
+      "Specialty Chemicals": {
+        "c": 76.89999999999999,
+        "t": "specialtychemicals"
+      },
+      "Specialty Industrial Machinery": {
+        "c": 84.7,
+        "t": "specialtyindustrialmachinery"
+      },
+      "Specialty Retail": {
+        "c": 113.5,
+        "t": "specialtyretail"
+      },
+      "Staffing & Employment Services": {
+        "c": 129.3,
+        "t": "staffingemploymentservices"
+      },
+      "Steel": {
+        "c": 98.8,
+        "t": "steel"
+      },
+      "Telecom Services": {
+        "c": 31.799999999999997,
+        "t": "telecomservices"
+      },
+      "Textile Manufacturing": {
+        "c": 105.39999999999999,
+        "t": "textilemanufacturing"
+      },
+      "Thermal Coal": {
+        "c": 97.0,
+        "t": "thermalcoal"
+      },
+      "Tobacco": {
+        "c": 77.49999999999999,
+        "t": "tobacco"
+      },
+      "Tools & Accessories": {
+        "c": 85.5,
+        "t": "toolsaccessories"
+      },
+      "Travel Services": {
+        "c": 48.1,
+        "t": "travelservices"
+      },
+      "Trucking": {
+        "c": 81.9,
+        "t": "trucking"
+      },
+      "Uranium": {
+        "c": 113.7,
+        "t": "uranium"
+      },
+      "Utilities - Diversified": {
+        "c": 32.7,
+        "t": "utilitiesdiversified"
+      },
+      "Utilities - Independent Power Producers": {
+        "c": 67.4,
+        "t": "utilitiesindependentpowerproducers"
+      },
+      "Utilities - Regulated Electric": {
+        "c": 54.4,
+        "t": "utilitiesregulatedelectric"
+      },
+      "Utilities - Regulated Gas": {
+        "c": 90.1,
+        "t": "utilitiesregulatedgas"
+      },
+      "Utilities - Regulated Water": {
+        "c": 16.9,
+        "t": "utilitiesregulatedwater"
+      },
+      "Utilities - Renewable": {
+        "c": 6.800000000000001,
+        "t": "utilitiesrenewable"
+      },
+      "Waste Management": {
+        "c": 56.4,
         "t": "wastemanagement"
       }
     }
