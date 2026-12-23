@@ -1,2741 +1,2741 @@
 {
-  "fetched_at": "2026-12-22T03:25:40Z",
+  "fetched_at": "2026-12-23T02:41:19Z",
   "industries": {
     "Advertising Agencies": {
       "ticker": "advertisingagencies",
       "perfs": {
-        "1D": 1.05,
-        "1W": 11.16,
-        "1M": 23.78,
-        "3M": 41.2,
-        "YTD": -20.82
+        "1D": 0.26,
+        "1W": 11.93,
+        "1M": 32.44,
+        "3M": 46.19,
+        "YTD": -20.61
       },
       "ranks": {
-        "1D": 41,
-        "1W": 7,
-        "1M": 2,
+        "1D": 67,
+        "1W": 5,
+        "1M": 1,
         "3M": 1,
         "YTD": 131
       },
-      "composite": 2.9,
-      "acceleration": -6
+      "composite": 1.8,
+      "acceleration": -4
     },
     "Aerospace & Defense": {
       "ticker": "aerospacedefense",
       "perfs": {
-        "1D": 0.62,
-        "1W": 3.08,
-        "1M": 9.48,
-        "3M": 1.84,
-        "YTD": 2.18
+        "1D": -0.64,
+        "1W": 2.93,
+        "1M": 14.42,
+        "3M": 3.0,
+        "YTD": 1.58
       },
       "ranks": {
-        "1D": 64,
-        "1W": 45,
-        "1M": 16,
+        "1D": 113,
+        "1W": 78,
+        "1M": 14,
         "3M": 65,
-        "YTD": 73
+        "YTD": 76
       },
-      "composite": 26.7,
-      "acceleration": 20
+      "composite": 31.9,
+      "acceleration": -13
     },
     "Agricultural Inputs": {
       "ticker": "agriculturalinputs",
       "perfs": {
-        "1D": 1.6,
-        "1W": 1.46,
-        "1M": 0.47,
-        "3M": -11.49,
-        "YTD": 5.86
+        "1D": -0.89,
+        "1W": 1.34,
+        "1M": 0.8,
+        "3M": -11.76,
+        "YTD": 4.91
       },
       "ranks": {
-        "1D": 14,
-        "1W": 73,
-        "1M": 82,
-        "3M": 116,
-        "YTD": 63
+        "1D": 122,
+        "1W": 104,
+        "1M": 92,
+        "3M": 119,
+        "YTD": 66
       },
-      "composite": 83.6,
-      "acceleration": 43
+      "composite": 97.1,
+      "acceleration": 15
     },
     "Airlines": {
       "ticker": "airlines",
       "perfs": {
-        "1D": 0.43,
-        "1W": -0.63,
-        "1M": 0.63,
-        "3M": -2.39,
-        "YTD": -2.37
+        "1D": -0.84,
+        "1W": -0.75,
+        "1M": 3.62,
+        "3M": -0.39,
+        "YTD": -3.19
       },
       "ranks": {
-        "1D": 79,
-        "1W": 108,
-        "1M": 78,
-        "3M": 80,
-        "YTD": 90
+        "1D": 119,
+        "1W": 132,
+        "1M": 71,
+        "3M": 78,
+        "YTD": 93
       },
-      "composite": 84.19999999999999,
-      "acceleration": -28
+      "composite": 83.89999999999999,
+      "acceleration": -54
     },
     "Airports & Air Services": {
       "ticker": "airportsairservices",
       "perfs": {
-        "1D": 0.95,
-        "1W": 1.53,
-        "1M": -1.59,
-        "3M": -5.32,
-        "YTD": -32.16
+        "1D": -1.58,
+        "1W": 0.8,
+        "1M": -1.12,
+        "3M": -5.55,
+        "YTD": -33.24
       },
       "ranks": {
-        "1D": 44,
-        "1W": 71,
-        "1M": 99,
-        "3M": 98,
+        "1D": 134,
+        "1W": 114,
+        "1M": 111,
+        "3M": 100,
         "YTD": 139
       },
-      "composite": 93.3,
-      "acceleration": 27
+      "composite": 110.49999999999999,
+      "acceleration": -14
     },
     "Aluminum": {
       "ticker": "aluminum",
       "perfs": {
-        "1D": 1.79,
-        "1W": 5.37,
-        "1M": 1.93,
-        "3M": -21.07,
-        "YTD": -23.53
+        "1D": -1.48,
+        "1W": 6.26,
+        "1M": 6.63,
+        "3M": -21.33,
+        "YTD": -24.66
       },
       "ranks": {
-        "1D": 12,
-        "1W": 32,
-        "1M": 69,
+        "1D": 132,
+        "1W": 30,
+        "1M": 45,
         "3M": 134,
-        "YTD": 132
+        "YTD": 133
       },
-      "composite": 68.1,
-      "acceleration": 102
+      "composite": 50.9,
+      "acceleration": 104
     },
     "Apparel Manufacturing": {
       "ticker": "apparelmanufacturing",
       "perfs": {
-        "1D": -2.58,
-        "1W": -2.15,
-        "1M": -5.93,
-        "3M": 4.37,
-        "YTD": -2.48
+        "1D": -0.67,
+        "1W": -0.11,
+        "1M": -4.5,
+        "3M": 5.94,
+        "YTD": -3.13
       },
       "ranks": {
-        "1D": 142,
-        "1W": 129,
-        "1M": 132,
+        "1D": 115,
+        "1W": 126,
+        "1M": 127,
         "3M": 48,
-        "YTD": 91
+        "YTD": 92
       },
-      "composite": 122.99999999999999,
-      "acceleration": -81
+      "composite": 118.89999999999999,
+      "acceleration": -78
     },
     "Apparel Retail": {
       "ticker": "apparelretail",
       "perfs": {
-        "1D": -2.31,
-        "1W": -0.95,
-        "1M": -5.67,
-        "3M": -3.27,
-        "YTD": -10.71
+        "1D": 0.23,
+        "1W": 0.72,
+        "1M": -4.92,
+        "3M": -3.23,
+        "YTD": -10.51
       },
       "ranks": {
-        "1D": 140,
-        "1W": 111,
-        "1M": 131,
-        "3M": 84,
-        "YTD": 112
+        "1D": 69,
+        "1W": 115,
+        "1M": 129,
+        "3M": 89,
+        "YTD": 113
       },
-      "composite": 122.3,
-      "acceleration": -27
+      "composite": 122.2,
+      "acceleration": -26
     },
     "Asset Management": {
       "ticker": "assetmanagement",
       "perfs": {
-        "1D": 1.07,
-        "1W": 3.91,
-        "1M": -0.94,
-        "3M": -3.99,
-        "YTD": -9.27
+        "1D": -0.18,
+        "1W": 5.13,
+        "1M": 2.2,
+        "3M": -2.97,
+        "YTD": -9.43
       },
       "ranks": {
-        "1D": 39,
-        "1W": 40,
-        "1M": 89,
+        "1D": 92,
+        "1W": 42,
+        "1M": 82,
         "3M": 88,
-        "YTD": 109
+        "YTD": 108
       },
-      "composite": 79.1,
-      "acceleration": 48
+      "composite": 74.6,
+      "acceleration": 46
     },
     "Auto & Truck Dealerships": {
       "ticker": "autotruckdealerships",
       "perfs": {
-        "1D": 1.39,
-        "1W": 3.0,
-        "1M": 10.89,
-        "3M": 11.79,
-        "YTD": -0.51
+        "1D": -0.08,
+        "1W": 5.71,
+        "1M": 14.5,
+        "3M": 13.39,
+        "YTD": -0.59
       },
       "ranks": {
-        "1D": 25,
-        "1W": 47,
-        "1M": 12,
-        "3M": 12,
-        "YTD": 84
+        "1D": 85,
+        "1W": 35,
+        "1M": 13,
+        "3M": 11,
+        "YTD": 86
       },
-      "composite": 18.999999999999996,
-      "acceleration": -35
+      "composite": 17.200000000000003,
+      "acceleration": -24
     },
     "Auto Manufacturers": {
       "ticker": "automanufacturers",
       "perfs": {
-        "1D": 1.04,
-        "1W": 7.21,
-        "1M": 4.76,
-        "3M": 3.67,
-        "YTD": -11.06
+        "1D": 0.27,
+        "1W": 6.99,
+        "1M": 12.15,
+        "3M": 3.9,
+        "YTD": -10.82
       },
       "ranks": {
-        "1D": 42,
-        "1W": 18,
-        "1M": 37,
-        "3M": 54,
-        "YTD": 114
+        "1D": 66,
+        "1W": 21,
+        "1M": 23,
+        "3M": 64,
+        "YTD": 115
       },
-      "composite": 34.9,
-      "acceleration": 36
+      "composite": 26.699999999999996,
+      "acceleration": 43
     },
     "Auto Parts": {
       "ticker": "autoparts",
       "perfs": {
-        "1D": 1.12,
-        "1W": -1.64,
-        "1M": -5.05,
-        "3M": -7.19,
-        "YTD": -10.28
+        "1D": 0.61,
+        "1W": 3.25,
+        "1M": -2.25,
+        "3M": -5.77,
+        "YTD": -9.74
       },
       "ranks": {
-        "1D": 35,
-        "1W": 123,
-        "1M": 126,
-        "3M": 105,
-        "YTD": 110
+        "1D": 46,
+        "1W": 68,
+        "1M": 118,
+        "3M": 103,
+        "YTD": 111
       },
-      "composite": 123.29999999999998,
-      "acceleration": -18
+      "composite": 106.49999999999999,
+      "acceleration": 35
     },
     "Banks - Diversified": {
       "ticker": "banksdiversified",
       "perfs": {
-        "1D": 0.83,
-        "1W": 2.85,
-        "1M": -4.54,
-        "3M": -14.65,
-        "YTD": -1.65
+        "1D": 0.33,
+        "1W": 4.62,
+        "1M": -1.03,
+        "3M": -13.17,
+        "YTD": -1.32
       },
       "ranks": {
-        "1D": 52,
+        "1D": 61,
         "1W": 50,
-        "1M": 123,
-        "3M": 123,
+        "1M": 110,
+        "3M": 122,
         "YTD": 88
       },
-      "composite": 108.39999999999999,
-      "acceleration": 73
+      "composite": 99.2,
+      "acceleration": 72
     },
     "Banks - Regional": {
       "ticker": "banksregional",
       "perfs": {
-        "1D": 0.57,
-        "1W": 1.07,
-        "1M": -4.58,
-        "3M": -9.96,
-        "YTD": -4.69
+        "1D": 0.03,
+        "1W": 3.01,
+        "1M": -3.01,
+        "3M": -8.15,
+        "YTD": -4.66
       },
       "ranks": {
-        "1D": 66,
-        "1W": 79,
-        "1M": 124,
-        "3M": 110,
-        "YTD": 98
+        "1D": 80,
+        "1W": 76,
+        "1M": 122,
+        "3M": 109,
+        "YTD": 100
       },
-      "composite": 113.6,
-      "acceleration": 31
+      "composite": 111.5,
+      "acceleration": 33
     },
     "Beverages - Brewers": {
       "ticker": "beveragesbrewers",
       "perfs": {
         "1D": 0.07,
-        "1W": -1.4,
-        "1M": -5.66,
-        "3M": -3.48,
-        "YTD": 11.65
+        "1W": -1.68,
+        "1M": -3.96,
+        "3M": -1.8,
+        "YTD": 11.72
       },
       "ranks": {
-        "1D": 97,
-        "1W": 119,
-        "1M": 130,
-        "3M": 86,
-        "YTD": 50
+        "1D": 79,
+        "1W": 140,
+        "1M": 124,
+        "3M": 84,
+        "YTD": 47
       },
-      "composite": 123.39999999999999,
-      "acceleration": -33
+      "composite": 123.2,
+      "acceleration": -56
     },
     "Beverages - Non-Alcoholic": {
       "ticker": "beveragesnonalcoholic",
       "perfs": {
-        "1D": -1.3,
-        "1W": -0.69,
-        "1M": -2.52,
-        "3M": 4.48,
-        "YTD": 17.5
+        "1D": 1.04,
+        "1W": 0.59,
+        "1M": -2.09,
+        "3M": 6.33,
+        "YTD": 18.72
       },
       "ranks": {
-        "1D": 133,
-        "1W": 109,
-        "1M": 108,
-        "3M": 47,
-        "YTD": 30
+        "1D": 18,
+        "1W": 118,
+        "1M": 117,
+        "3M": 45,
+        "YTD": 25
       },
-      "composite": 102.1,
-      "acceleration": -62
+      "composite": 110.0,
+      "acceleration": -73
     },
     "Beverages - Wineries & Distilleries": {
       "ticker": "beverageswineriesdistilleries",
       "perfs": {
-        "1D": -1.34,
-        "1W": -4.76,
-        "1M": -3.51,
-        "3M": 8.47,
-        "YTD": -7.45
+        "1D": 0.57,
+        "1W": -3.02,
+        "1M": -1.61,
+        "3M": 10.97,
+        "YTD": -6.92
       },
       "ranks": {
-        "1D": 136,
-        "1W": 142,
-        "1M": 115,
-        "3M": 24,
-        "YTD": 105
+        "1D": 49,
+        "1W": 143,
+        "1M": 114,
+        "3M": 23,
+        "YTD": 104
       },
-      "composite": 111.30000000000001,
-      "acceleration": -118
+      "composite": 110.7,
+      "acceleration": -120
     },
     "Biotechnology": {
       "ticker": "biotechnology",
       "perfs": {
-        "1D": -0.02,
-        "1W": 0.77,
-        "1M": 9.87,
-        "3M": 1.49,
-        "YTD": 13.82
+        "1D": -0.63,
+        "1W": 1.21,
+        "1M": 11.66,
+        "3M": 3.95,
+        "YTD": 12.8
       },
       "ranks": {
-        "1D": 104,
-        "1W": 87,
-        "1M": 15,
-        "3M": 69,
-        "YTD": 39
+        "1D": 112,
+        "1W": 108,
+        "1M": 25,
+        "3M": 63,
+        "YTD": 44
       },
-      "composite": 34.800000000000004,
-      "acceleration": -18
+      "composite": 45.400000000000006,
+      "acceleration": -45
     },
     "Broadcasting": {
       "ticker": "broadcasting",
       "perfs": {
-        "1D": 2.14,
-        "1W": 4.31,
-        "1M": 7.02,
-        "3M": 13.45,
-        "YTD": -3.62
+        "1D": 0.7,
+        "1W": 6.66,
+        "1M": 11.06,
+        "3M": 16.05,
+        "YTD": -2.95
       },
       "ranks": {
-        "1D": 8,
-        "1W": 38,
-        "1M": 24,
-        "3M": 8,
-        "YTD": 92
+        "1D": 42,
+        "1W": 23,
+        "1M": 26,
+        "3M": 6,
+        "YTD": 90
       },
-      "composite": 25.2,
-      "acceleration": -30
+      "composite": 23.400000000000002,
+      "acceleration": -17
     },
     "Building Materials": {
       "ticker": "buildingmaterials",
       "perfs": {
-        "1D": 1.06,
-        "1W": -1.25,
-        "1M": 0.48,
-        "3M": 2.07,
-        "YTD": -17.46
+        "1D": 0.28,
+        "1W": 1.8,
+        "1M": 2.68,
+        "3M": 5.19,
+        "YTD": -17.23
       },
       "ranks": {
-        "1D": 40,
-        "1W": 117,
-        "1M": 81,
-        "3M": 62,
-        "YTD": 126
+        "1D": 65,
+        "1W": 101,
+        "1M": 76,
+        "3M": 54,
+        "YTD": 127
       },
-      "composite": 86.3,
-      "acceleration": -55
+      "composite": 78.80000000000001,
+      "acceleration": -47
     },
     "Building Products & Equipment": {
       "ticker": "buildingproductsequipment",
       "perfs": {
-        "1D": 0.01,
-        "1W": 0.94,
-        "1M": 2.55,
-        "3M": -3.02,
-        "YTD": 2.16
+        "1D": -0.22,
+        "1W": 2.59,
+        "1M": 5.87,
+        "3M": -2.71,
+        "YTD": 1.93
       },
       "ranks": {
-        "1D": 102,
-        "1W": 83,
-        "1M": 59,
-        "3M": 83,
+        "1D": 95,
+        "1W": 86,
+        "1M": 53,
+        "3M": 87,
         "YTD": 74
       },
-      "composite": 66.2,
-      "acceleration": 0
+      "composite": 63.0,
+      "acceleration": 1
     },
     "Business Equipment & Supplies": {
       "ticker": "businessequipmentsupplies",
       "perfs": {
-        "1D": 1.57,
-        "1W": 0.22,
-        "1M": -2.96,
-        "3M": -6.45,
-        "YTD": 2.46
+        "1D": 0.56,
+        "1W": 2.57,
+        "1M": 2.34,
+        "3M": -5.48,
+        "YTD": 2.72
       },
       "ranks": {
-        "1D": 16,
-        "1W": 96,
-        "1M": 111,
-        "3M": 102,
+        "1D": 51,
+        "1W": 87,
+        "1M": 78,
+        "3M": 99,
         "YTD": 72
       },
-      "composite": 107.1,
-      "acceleration": 6
+      "composite": 81.9,
+      "acceleration": 12
     },
     "Capital Markets": {
       "ticker": "capitalmarkets",
       "perfs": {
-        "1D": 0.34,
-        "1W": 4.95,
-        "1M": -1.74,
-        "3M": -18.18,
-        "YTD": -10.95
+        "1D": -0.58,
+        "1W": 6.13,
+        "1M": 3.4,
+        "3M": -17.56,
+        "YTD": -11.47
       },
       "ranks": {
-        "1D": 84,
-        "1W": 34,
-        "1M": 101,
-        "3M": 128,
-        "YTD": 113
+        "1D": 109,
+        "1W": 32,
+        "1M": 73,
+        "3M": 130,
+        "YTD": 117
       },
-      "composite": 90.29999999999998,
-      "acceleration": 94
+      "composite": 70.5,
+      "acceleration": 98
     },
     "Chemicals": {
       "ticker": "chemicals",
       "perfs": {
-        "1D": 2.34,
-        "1W": 3.71,
-        "1M": -9.35,
-        "3M": -8.7,
-        "YTD": 7.95
+        "1D": -0.47,
+        "1W": 4.93,
+        "1M": -5.78,
+        "3M": -10.23,
+        "YTD": 7.45
       },
       "ranks": {
-        "1D": 5,
-        "1W": 41,
-        "1M": 141,
-        "3M": 109,
+        "1D": 105,
+        "1W": 45,
+        "1M": 136,
+        "3M": 114,
         "YTD": 59
       },
-      "composite": 117.8,
-      "acceleration": 68
+      "composite": 115.6,
+      "acceleration": 69
     },
     "Coking Coal": {
       "ticker": "cokingcoal",
       "perfs": {
-        "1D": 2.27,
-        "1W": 7.3,
-        "1M": 7.21,
-        "3M": -10.98,
-        "YTD": -12.51
+        "1D": 3.32,
+        "1W": 13.4,
+        "1M": 15.09,
+        "3M": -5.67,
+        "YTD": -9.6
       },
       "ranks": {
-        "1D": 6,
-        "1W": 17,
-        "1M": 22,
-        "3M": 111,
-        "YTD": 118
+        "1D": 1,
+        "1W": 2,
+        "1M": 10,
+        "3M": 101,
+        "YTD": 109
       },
-      "composite": 29.9,
-      "acceleration": 94
+      "composite": 17.5,
+      "acceleration": 99
     },
     "Communication Equipment": {
       "ticker": "communicationequipment",
       "perfs": {
-        "1D": 0.53,
-        "1W": 10.9,
-        "1M": 25.2,
-        "3M": 5.08,
-        "YTD": 54.34
+        "1D": -1.3,
+        "1W": 9.95,
+        "1M": 31.51,
+        "3M": 4.14,
+        "YTD": 52.34
       },
       "ranks": {
-        "1D": 71,
-        "1W": 8,
-        "1M": 1,
-        "3M": 46,
+        "1D": 129,
+        "1W": 10,
+        "1M": 2,
+        "3M": 60,
         "YTD": 4
       },
-      "composite": 6.9,
-      "acceleration": 38
+      "composite": 9.4,
+      "acceleration": 50
     },
     "Computer Hardware": {
       "ticker": "computerhardware",
       "perfs": {
-        "1D": 0.88,
-        "1W": 17.83,
-        "1M": 17.49,
-        "3M": -25.16,
-        "YTD": 88.42
+        "1D": -2.93,
+        "1W": 15.33,
+        "1M": 29.12,
+        "3M": -26.87,
+        "YTD": 82.9
       },
       "ranks": {
-        "1D": 50,
+        "1D": 138,
         "1W": 1,
-        "1M": 5,
-        "3M": 136,
+        "1M": 3,
+        "3M": 137,
         "YTD": 2
       },
-      "composite": 17.3,
-      "acceleration": 135
+      "composite": 16.0,
+      "acceleration": 136
     },
     "Confectioners": {
       "ticker": "confectioners",
       "perfs": {
-        "1D": -0.58,
-        "1W": -1.75,
-        "1M": -4.36,
-        "3M": 1.79,
-        "YTD": 9.5
+        "1D": 0.22,
+        "1W": -1.26,
+        "1M": -4.97,
+        "3M": 1.55,
+        "YTD": 9.74
       },
       "ranks": {
-        "1D": 121,
-        "1W": 124,
-        "1M": 121,
-        "3M": 66,
-        "YTD": 55
+        "1D": 70,
+        "1W": 137,
+        "1M": 131,
+        "3M": 72,
+        "YTD": 54
       },
-      "composite": 116.09999999999998,
-      "acceleration": -58
+      "composite": 126.3,
+      "acceleration": -65
     },
     "Conglomerates": {
       "ticker": "conglomerates",
       "perfs": {
-        "1D": 0.45,
-        "1W": 2.38,
-        "1M": 3.69,
-        "3M": 5.83,
-        "YTD": 9.52
+        "1D": -0.17,
+        "1W": 4.44,
+        "1M": 4.99,
+        "3M": 5.4,
+        "YTD": 9.35
       },
       "ranks": {
-        "1D": 78,
-        "1W": 56,
-        "1M": 48,
-        "3M": 41,
-        "YTD": 54
+        "1D": 89,
+        "1W": 52,
+        "1M": 60,
+        "3M": 53,
+        "YTD": 56
       },
-      "composite": 48.9,
-      "acceleration": -15
+      "composite": 57.7,
+      "acceleration": 1
     },
     "Consulting Services": {
       "ticker": "consultingservices",
       "perfs": {
-        "1D": 0.14,
-        "1W": -1.42,
-        "1M": 4.83,
-        "3M": 19.75,
-        "YTD": -5.12
+        "1D": 1.06,
+        "1W": 1.98,
+        "1M": 5.66,
+        "3M": 22.3,
+        "YTD": -4.12
       },
       "ranks": {
-        "1D": 92,
-        "1W": 120,
-        "1M": 36,
-        "3M": 2,
+        "1D": 17,
+        "1W": 96,
+        "1M": 56,
+        "3M": 3,
         "YTD": 99
       },
-      "composite": 49.400000000000006,
-      "acceleration": -118
+      "composite": 58.699999999999996,
+      "acceleration": -93
     },
     "Consumer Electronics": {
       "ticker": "consumerelectronics",
       "perfs": {
-        "1D": 1.3,
-        "1W": 2.8,
-        "1M": -2.09,
-        "3M": 0.95,
-        "YTD": 24.64
+        "1D": -0.12,
+        "1W": 4.25,
+        "1M": -0.38,
+        "3M": 1.65,
+        "YTD": 24.49
       },
       "ranks": {
-        "1D": 29,
-        "1W": 51,
-        "1M": 104,
-        "3M": 73,
+        "1D": 87,
+        "1W": 55,
+        "1M": 102,
+        "3M": 70,
         "YTD": 12
       },
-      "composite": 90.3,
-      "acceleration": 22
+      "composite": 89.39999999999999,
+      "acceleration": 15
     },
     "Copper": {
       "ticker": "copper",
       "perfs": {
-        "1D": 0.12,
-        "1W": 4.38,
-        "1M": 1.97,
-        "3M": -30.29,
-        "YTD": 1.79
+        "1D": -1.28,
+        "1W": 5.17,
+        "1M": 6.8,
+        "3M": -29.55,
+        "YTD": 0.49
       },
       "ranks": {
-        "1D": 94,
-        "1W": 37,
-        "1M": 68,
+        "1D": 128,
+        "1W": 40,
+        "1M": 44,
         "3M": 141,
-        "YTD": 75
+        "YTD": 81
       },
-      "composite": 69.1,
-      "acceleration": 104
+      "composite": 52.9,
+      "acceleration": 101
     },
     "Credit Services": {
       "ticker": "creditservices",
       "perfs": {
-        "1D": 0.51,
-        "1W": 0.79,
-        "1M": 3.84,
-        "3M": 10.68,
-        "YTD": 4.92
+        "1D": 1.1,
+        "1W": 4.73,
+        "1M": 6.0,
+        "3M": 12.36,
+        "YTD": 6.07
       },
       "ranks": {
-        "1D": 72,
-        "1W": 86,
-        "1M": 46,
+        "1D": 13,
+        "1W": 47,
+        "1M": 52,
         "3M": 17,
-        "YTD": 67
+        "YTD": 62
       },
-      "composite": 51.099999999999994,
-      "acceleration": -69
+      "composite": 47.5,
+      "acceleration": -30
     },
     "Department Stores": {
       "ticker": "departmentstores",
       "perfs": {
-        "1D": -3.57,
-        "1W": -1.0,
-        "1M": -15.77,
-        "3M": -16.89,
-        "YTD": -14.54
+        "1D": -0.97,
+        "1W": 1.97,
+        "1M": -14.79,
+        "3M": -15.9,
+        "YTD": -15.37
       },
       "ranks": {
-        "1D": 144,
-        "1W": 113,
+        "1D": 123,
+        "1W": 97,
         "1M": 144,
-        "3M": 126,
+        "3M": 125,
         "YTD": 121
       },
-      "composite": 136.0,
-      "acceleration": 13
+      "composite": 132.7,
+      "acceleration": 28
     },
     "Diagnostics & Research": {
       "ticker": "diagnosticsresearch",
       "perfs": {
-        "1D": 1.44,
-        "1W": 6.69,
-        "1M": 6.16,
-        "3M": 8.18,
-        "YTD": 24.07
+        "1D": -0.73,
+        "1W": 6.38,
+        "1M": 8.34,
+        "3M": 7.4,
+        "YTD": 23.16
       },
       "ranks": {
-        "1D": 22,
-        "1W": 21,
-        "1M": 30,
-        "3M": 27,
-        "YTD": 14
+        "1D": 117,
+        "1W": 28,
+        "1M": 34,
+        "3M": 37,
+        "YTD": 17
       },
-      "composite": 27.9,
-      "acceleration": 6
+      "composite": 33.1,
+      "acceleration": 9
     },
     "Discount Stores": {
       "ticker": "discountstores",
       "perfs": {
-        "1D": -0.69,
-        "1W": -0.83,
-        "1M": -3.26,
-        "3M": 12.24,
-        "YTD": 14.86
+        "1D": 1.22,
+        "1W": 2.48,
+        "1M": -3.02,
+        "3M": 13.34,
+        "YTD": 16.26
       },
       "ranks": {
-        "1D": 123,
-        "1W": 110,
-        "1M": 113,
-        "3M": 10,
-        "YTD": 38
+        "1D": 10,
+        "1W": 90,
+        "1M": 123,
+        "3M": 12,
+        "YTD": 35
       },
-      "composite": 102.1,
-      "acceleration": -100
+      "composite": 105.3,
+      "acceleration": -78
     },
     "Drug Manufacturers - General": {
       "ticker": "drugmanufacturersgeneral",
       "perfs": {
-        "1D": 0.02,
-        "1W": -2.38,
-        "1M": -1.17,
-        "3M": 3.78,
-        "YTD": 17.38
+        "1D": 0.68,
+        "1W": -0.12,
+        "1M": -0.6,
+        "3M": 5.56,
+        "YTD": 18.17
       },
       "ranks": {
-        "1D": 101,
-        "1W": 130,
-        "1M": 93,
-        "3M": 53,
-        "YTD": 31
+        "1D": 44,
+        "1W": 127,
+        "1M": 104,
+        "3M": 51,
+        "YTD": 27
       },
-      "composite": 96.39999999999999,
-      "acceleration": -77
+      "composite": 103.3,
+      "acceleration": -76
     },
     "Drug Manufacturers - Specialty & Generic": {
       "ticker": "drugmanufacturersspecialtygeneric",
       "perfs": {
-        "1D": 0.4,
-        "1W": -0.02,
-        "1M": 2.96,
-        "3M": 7.58,
-        "YTD": 9.33
+        "1D": 0.72,
+        "1W": 1.94,
+        "1M": 4.15,
+        "3M": 10.04,
+        "YTD": 10.11
       },
       "ranks": {
-        "1D": 81,
-        "1W": 102,
-        "1M": 55,
-        "3M": 31,
-        "YTD": 56
+        "1D": 41,
+        "1W": 99,
+        "1M": 65,
+        "3M": 25,
+        "YTD": 52
       },
-      "composite": 62.00000000000001,
-      "acceleration": -71
+      "composite": 67.8,
+      "acceleration": -74
     },
     "Education & Training Services": {
       "ticker": "educationtrainingservices",
       "perfs": {
-        "1D": -0.36,
-        "1W": 1.69,
-        "1M": 1.13,
-        "3M": -11.94,
-        "YTD": -13.92
+        "1D": 0.91,
+        "1W": 3.35,
+        "1M": 5.64,
+        "3M": -12.11,
+        "YTD": -13.13
       },
       "ranks": {
-        "1D": 115,
+        "1D": 29,
         "1W": 65,
-        "1M": 73,
-        "3M": 118,
+        "1M": 57,
+        "3M": 120,
         "YTD": 119
       },
-      "composite": 75.89999999999999,
-      "acceleration": 53
+      "composite": 64.9,
+      "acceleration": 55
     },
     "Electrical Equipment & Parts": {
       "ticker": "electricalequipmentparts",
       "perfs": {
-        "1D": 0.49,
-        "1W": 12.63,
-        "1M": 10.93,
-        "3M": -21.36,
-        "YTD": 23.15
+        "1D": -3.74,
+        "1W": 9.35,
+        "1M": 18.13,
+        "3M": -23.76,
+        "YTD": 18.57
       },
       "ranks": {
-        "1D": 73,
-        "1W": 4,
-        "1M": 11,
+        "1D": 141,
+        "1W": 14,
+        "1M": 8,
         "3M": 135,
-        "YTD": 16
+        "YTD": 26
       },
-      "composite": 22.0,
-      "acceleration": 131
+      "composite": 21.9,
+      "acceleration": 121
     },
     "Electronic Components": {
       "ticker": "electroniccomponents",
       "perfs": {
-        "1D": 0.07,
-        "1W": 12.26,
-        "1M": 6.57,
-        "3M": -14.8,
-        "YTD": 15.1
+        "1D": -2.94,
+        "1W": 10.12,
+        "1M": 13.55,
+        "3M": -16.61,
+        "YTD": 11.72
       },
       "ranks": {
-        "1D": 98,
-        "1W": 5,
-        "1M": 26,
-        "3M": 124,
-        "YTD": 37
+        "1D": 139,
+        "1W": 8,
+        "1M": 15,
+        "3M": 128,
+        "YTD": 48
       },
-      "composite": 31.6,
-      "acceleration": 119
+      "composite": 24.9,
+      "acceleration": 120
     },
     "Electronic Gaming & Multimedia": {
       "ticker": "electronicgamingmultimedia",
       "perfs": {
-        "1D": 2.63,
-        "1W": 2.54,
-        "1M": 16.21,
-        "3M": 8.22,
-        "YTD": -15.73
+        "1D": -0.21,
+        "1W": 2.15,
+        "1M": 18.41,
+        "3M": 9.16,
+        "YTD": -15.9
       },
       "ranks": {
-        "1D": 3,
-        "1W": 54,
-        "1M": 6,
-        "3M": 26,
-        "YTD": 122
+        "1D": 94,
+        "1W": 93,
+        "1M": 7,
+        "3M": 29,
+        "YTD": 123
       },
-      "composite": 17.6,
-      "acceleration": -28
+      "composite": 26.4,
+      "acceleration": -64
     },
     "Electronics & Computer Distribution": {
       "ticker": "electronicscomputerdistribution",
       "perfs": {
-        "1D": -1.17,
-        "1W": 8.39,
-        "1M": 3.57,
-        "3M": -13.1,
-        "YTD": 68.77
+        "1D": -1.51,
+        "1W": 7.78,
+        "1M": 7.97,
+        "3M": -16.35,
+        "YTD": 66.23
       },
       "ranks": {
-        "1D": 132,
-        "1W": 13,
-        "1M": 50,
-        "3M": 120,
+        "1D": 133,
+        "1W": 19,
+        "1M": 37,
+        "3M": 127,
         "YTD": 3
       },
-      "composite": 49.6,
-      "acceleration": 107
+      "composite": 42.4,
+      "acceleration": 108
     },
     "Engineering & Construction": {
       "ticker": "engineeringconstruction",
       "perfs": {
-        "1D": 0.55,
-        "1W": 7.12,
-        "1M": 8.49,
-        "3M": -4.91,
-        "YTD": 12.74
+        "1D": -1.2,
+        "1W": 6.87,
+        "1M": 12.3,
+        "3M": -5.14,
+        "YTD": 11.38
       },
       "ranks": {
-        "1D": 68,
-        "1W": 19,
-        "1M": 19,
-        "3M": 95,
-        "YTD": 45
+        "1D": 126,
+        "1W": 22,
+        "1M": 21,
+        "3M": 98,
+        "YTD": 50
       },
-      "composite": 26.599999999999998,
+      "composite": 28.900000000000002,
       "acceleration": 76
     },
     "Entertainment": {
       "ticker": "entertainment",
       "perfs": {
-        "1D": 1.98,
-        "1W": 2.34,
-        "1M": 9.45,
-        "3M": 3.26,
-        "YTD": -10.46
+        "1D": 0.93,
+        "1W": 4.61,
+        "1M": 13.09,
+        "3M": 5.19,
+        "YTD": -9.62
       },
       "ranks": {
-        "1D": 9,
-        "1W": 57,
-        "1M": 17,
-        "3M": 56,
-        "YTD": 111
+        "1D": 27,
+        "1W": 51,
+        "1M": 18,
+        "3M": 55,
+        "YTD": 110
       },
-      "composite": 28.9,
-      "acceleration": -1
+      "composite": 28.3,
+      "acceleration": 4
     },
     "Farm & Heavy Construction Machinery": {
       "ticker": "farmheavyconstructionmachinery",
       "perfs": {
-        "1D": 1.2,
-        "1W": 4.56,
-        "1M": 4.35,
-        "3M": -19.91,
-        "YTD": 9.86
+        "1D": -0.17,
+        "1W": 5.94,
+        "1M": 8.19,
+        "3M": -20.31,
+        "YTD": 9.68
       },
       "ranks": {
-        "1D": 32,
-        "1W": 35,
-        "1M": 42,
-        "3M": 131,
-        "YTD": 52
+        "1D": 90,
+        "1W": 33,
+        "1M": 35,
+        "3M": 133,
+        "YTD": 55
       },
-      "composite": 49.5,
-      "acceleration": 96
+      "composite": 44.400000000000006,
+      "acceleration": 100
     },
     "Farm Products": {
       "ticker": "farmproducts",
       "perfs": {
-        "1D": -0.26,
-        "1W": -0.42,
-        "1M": -5.63,
-        "3M": -15.35,
-        "YTD": -0.23
+        "1D": 0.43,
+        "1W": 0.25,
+        "1M": -5.37,
+        "3M": -14.85,
+        "YTD": 0.2
       },
       "ranks": {
-        "1D": 108,
-        "1W": 107,
-        "1M": 129,
-        "3M": 125,
-        "YTD": 83
+        "1D": 55,
+        "1W": 120,
+        "1M": 133,
+        "3M": 123,
+        "YTD": 84
       },
-      "composite": 124.2,
-      "acceleration": 18
+      "composite": 129.4,
+      "acceleration": 3
     },
     "Financial Conglomerates": {
       "ticker": "financialconglomerates",
       "perfs": {
-        "1D": 0.22,
-        "1W": 3.06,
-        "1M": 2.49,
-        "3M": -11.47,
-        "YTD": 18.62
+        "1D": 0.29,
+        "1W": 4.71,
+        "1M": 4.87,
+        "3M": -10.62,
+        "YTD": 18.97
       },
       "ranks": {
-        "1D": 89,
-        "1W": 46,
-        "1M": 61,
-        "3M": 115,
-        "YTD": 25
+        "1D": 64,
+        "1W": 49,
+        "1M": 62,
+        "3M": 117,
+        "YTD": 23
       },
-      "composite": 63.4,
-      "acceleration": 69
+      "composite": 64.9,
+      "acceleration": 68
     },
     "Financial Data & Stock Exchanges": {
       "ticker": "financialdatastockexchanges",
       "perfs": {
-        "1D": 0.69,
-        "1W": 1.46,
-        "1M": 2.75,
-        "3M": 9.65,
-        "YTD": 0.83
+        "1D": 0.77,
+        "1W": 3.63,
+        "1M": 4.35,
+        "3M": 9.37,
+        "YTD": 1.6
       },
       "ranks": {
-        "1D": 58,
-        "1W": 74,
-        "1M": 56,
-        "3M": 20,
-        "YTD": 79
+        "1D": 35,
+        "1W": 64,
+        "1M": 64,
+        "3M": 28,
+        "YTD": 75
       },
-      "composite": 56.0,
-      "acceleration": -54
+      "composite": 60.39999999999999,
+      "acceleration": -36
     },
     "Food Distribution": {
       "ticker": "fooddistribution",
       "perfs": {
-        "1D": -1.14,
-        "1W": -1.08,
-        "1M": 2.12,
-        "3M": 6.47,
-        "YTD": 20.86
+        "1D": 0.18,
+        "1W": 0.96,
+        "1M": 1.55,
+        "3M": 8.11,
+        "YTD": 21.09
       },
       "ranks": {
-        "1D": 131,
-        "1W": 115,
-        "1M": 65,
-        "3M": 37,
-        "YTD": 22
+        "1D": 74,
+        "1W": 109,
+        "1M": 88,
+        "3M": 36,
+        "YTD": 20
       },
-      "composite": 72.2,
-      "acceleration": -78
+      "composite": 86.99999999999999,
+      "acceleration": -73
     },
     "Footwear & Accessories": {
       "ticker": "footwearaccessories",
       "perfs": {
-        "1D": 1.18,
-        "1W": -3.71,
-        "1M": -7.62,
-        "3M": -7.66,
+        "1D": 0.0,
+        "1W": -1.05,
+        "1M": -4.58,
+        "3M": -7.43,
         "YTD": -39.77
       },
       "ranks": {
-        "1D": 33,
-        "1W": 138,
-        "1M": 137,
-        "3M": 106,
+        "1D": 82,
+        "1W": 135,
+        "1M": 128,
+        "3M": 107,
         "YTD": 142
       },
-      "composite": 134.1,
-      "acceleration": -32
+      "composite": 127.3,
+      "acceleration": -28
     },
     "Furnishings, Fixtures & Appliances": {
       "ticker": "furnishingsfixturesappliances",
       "perfs": {
-        "1D": 0.18,
-        "1W": 2.3,
-        "1M": 6.15,
-        "3M": 16.09,
-        "YTD": 18.36
+        "1D": -3.68,
+        "1W": -0.78,
+        "1M": 4.08,
+        "3M": 13.34,
+        "YTD": 14.01
       },
       "ranks": {
-        "1D": 90,
-        "1W": 58,
-        "1M": 31,
-        "3M": 6,
-        "YTD": 27
+        "1D": 140,
+        "1W": 133,
+        "1M": 66,
+        "3M": 13,
+        "YTD": 38
       },
-      "composite": 33.9,
-      "acceleration": -52
+      "composite": 74.1,
+      "acceleration": -120
     },
     "Gambling": {
       "ticker": "gambling",
       "perfs": {
-        "1D": 0.92,
-        "1W": 6.03,
-        "1M": 4.04,
-        "3M": -13.5,
-        "YTD": -49.24
+        "1D": -0.64,
+        "1W": 3.2,
+        "1M": 6.43,
+        "3M": -12.15,
+        "YTD": -49.57
       },
       "ranks": {
-        "1D": 48,
-        "1W": 26,
-        "1M": 45,
+        "1D": 114,
+        "1W": 69,
+        "1M": 47,
         "3M": 121,
         "YTD": 143
       },
-      "composite": 48.8,
-      "acceleration": 95
+      "composite": 58.800000000000004,
+      "acceleration": 52
     },
     "Gold": {
       "ticker": "gold",
       "perfs": {
-        "1D": 0.42,
-        "1W": 1.88,
-        "1M": 7.1,
-        "3M": -19.76,
-        "YTD": -7.13
+        "1D": -0.45,
+        "1W": 0.95,
+        "1M": 12.24,
+        "3M": -16.72,
+        "YTD": -7.55
       },
       "ranks": {
-        "1D": 80,
-        "1W": 64,
-        "1M": 23,
-        "3M": 130,
-        "YTD": 104
+        "1D": 104,
+        "1W": 110,
+        "1M": 22,
+        "3M": 129,
+        "YTD": 105
       },
-      "composite": 41.9,
-      "acceleration": 66
+      "composite": 50.3,
+      "acceleration": 19
     },
     "Grocery Stores": {
       "ticker": "grocerystores",
       "perfs": {
-        "1D": -1.33,
-        "1W": -2.03,
-        "1M": -2.63,
-        "3M": 3.87,
-        "YTD": -5.29
+        "1D": 1.35,
+        "1W": 2.76,
+        "1M": -1.89,
+        "3M": 7.39,
+        "YTD": -4.01
       },
       "ranks": {
-        "1D": 134,
-        "1W": 127,
-        "1M": 109,
-        "3M": 52,
-        "YTD": 101
+        "1D": 9,
+        "1W": 80,
+        "1M": 116,
+        "3M": 38,
+        "YTD": 97
       },
-      "composite": 106.9,
-      "acceleration": -75
+      "composite": 100.99999999999999,
+      "acceleration": -42
     },
     "Health Information Services": {
       "ticker": "healthinformationservices",
       "perfs": {
-        "1D": 0.93,
-        "1W": 5.68,
-        "1M": 6.45,
-        "3M": 6.55,
-        "YTD": 22.31
+        "1D": -0.59,
+        "1W": 6.38,
+        "1M": 7.27,
+        "3M": 5.66,
+        "YTD": 21.59
       },
       "ranks": {
-        "1D": 47,
+        "1D": 110,
         "1W": 29,
-        "1M": 28,
-        "3M": 36,
+        "1M": 40,
+        "3M": 49,
         "YTD": 19
       },
-      "composite": 29.0,
-      "acceleration": 7
+      "composite": 38.699999999999996,
+      "acceleration": 20
     },
     "Healthcare Plans": {
       "ticker": "healthcareplans",
       "perfs": {
-        "1D": 1.08,
-        "1W": 2.98,
-        "1M": 2.66,
-        "3M": -4.41,
-        "YTD": 9.26
+        "1D": -0.86,
+        "1W": 3.2,
+        "1M": 0.34,
+        "3M": -4.43,
+        "YTD": 8.32
       },
       "ranks": {
-        "1D": 37,
-        "1W": 48,
-        "1M": 57,
-        "3M": 92,
-        "YTD": 57
+        "1D": 121,
+        "1W": 70,
+        "1M": 97,
+        "3M": 93,
+        "YTD": 58
       },
-      "composite": 58.7,
-      "acceleration": 44
+      "composite": 91.19999999999999,
+      "acceleration": 23
     },
     "Home Improvement Retail": {
       "ticker": "homeimprovementretail",
       "perfs": {
-        "1D": -1.33,
-        "1W": -3.74,
-        "1M": -2.46,
-        "3M": 7.72,
-        "YTD": -6.73
+        "1D": 0.75,
+        "1W": -0.0,
+        "1M": -2.43,
+        "3M": 11.57,
+        "YTD": -6.03
       },
       "ranks": {
-        "1D": 135,
-        "1W": 139,
-        "1M": 106,
-        "3M": 30,
-        "YTD": 102
+        "1D": 37,
+        "1W": 125,
+        "1M": 119,
+        "3M": 21,
+        "YTD": 103
       },
-      "composite": 104.99999999999999,
-      "acceleration": -109
+      "composite": 110.39999999999999,
+      "acceleration": -104
     },
     "Household & Personal Products": {
       "ticker": "householdpersonalproducts",
       "perfs": {
-        "1D": -0.66,
-        "1W": -1.06,
-        "1M": 1.31,
-        "3M": 10.91,
-        "YTD": 13.33
+        "1D": 0.25,
+        "1W": 0.05,
+        "1M": 0.74,
+        "3M": 12.22,
+        "YTD": 13.62
       },
       "ranks": {
-        "1D": 122,
-        "1W": 114,
-        "1M": 72,
-        "3M": 16,
+        "1D": 68,
+        "1W": 123,
+        "1M": 93,
+        "3M": 18,
         "YTD": 42
       },
-      "composite": 74.8,
-      "acceleration": -98
+      "composite": 91.49999999999999,
+      "acceleration": -105
     },
     "Industrial Distribution": {
       "ticker": "industrialdistribution",
       "perfs": {
-        "1D": -0.36,
-        "1W": 0.19,
-        "1M": -1.09,
-        "3M": 2.3,
-        "YTD": 13.69
+        "1D": -0.84,
+        "1W": 1.25,
+        "1M": 2.2,
+        "3M": 1.09,
+        "YTD": 12.75
       },
       "ranks": {
-        "1D": 116,
-        "1W": 98,
-        "1M": 92,
-        "3M": 60,
-        "YTD": 40
+        "1D": 120,
+        "1W": 107,
+        "1M": 83,
+        "3M": 75,
+        "YTD": 45
       },
-      "composite": 90.0,
-      "acceleration": -38
+      "composite": 87.0,
+      "acceleration": -32
     },
     "Information Technology Services": {
       "ticker": "informationtechnologyservices",
       "perfs": {
-        "1D": 0.29,
-        "1W": 0.75,
-        "1M": 10.51,
-        "3M": 11.55,
-        "YTD": -16.4
+        "1D": 0.31,
+        "1W": 3.05,
+        "1M": 10.77,
+        "3M": 11.99,
+        "YTD": -16.14
       },
       "ranks": {
-        "1D": 85,
-        "1W": 88,
-        "1M": 13,
-        "3M": 14,
-        "YTD": 123
+        "1D": 63,
+        "1W": 75,
+        "1M": 28,
+        "3M": 19,
+        "YTD": 124
       },
-      "composite": 28.1,
-      "acceleration": -74
+      "composite": 36.49999999999999,
+      "acceleration": -56
     },
     "Insurance - Diversified": {
       "ticker": "insurancediversified",
       "perfs": {
-        "1D": 0.46,
-        "1W": 2.8,
-        "1M": 0.29,
-        "3M": 12.18,
-        "YTD": 12.7
+        "1D": 1.08,
+        "1W": 5.3,
+        "1M": 1.75,
+        "3M": 12.63,
+        "YTD": 13.93
       },
       "ranks": {
-        "1D": 76,
-        "1W": 52,
-        "1M": 84,
-        "3M": 11,
-        "YTD": 46
+        "1D": 15,
+        "1W": 39,
+        "1M": 87,
+        "3M": 16,
+        "YTD": 39
       },
       "composite": 70.3,
-      "acceleration": -41
+      "acceleration": -23
     },
     "Insurance - Life": {
       "ticker": "insurancelife",
       "perfs": {
-        "1D": 0.94,
-        "1W": 2.22,
-        "1M": -7.24,
-        "3M": -7.91,
-        "YTD": 0.08
+        "1D": 0.34,
+        "1W": 4.17,
+        "1M": -5.12,
+        "3M": -7.43,
+        "YTD": 0.42
       },
       "ranks": {
-        "1D": 46,
-        "1W": 59,
-        "1M": 136,
-        "3M": 107,
-        "YTD": 82
+        "1D": 60,
+        "1W": 56,
+        "1M": 132,
+        "3M": 108,
+        "YTD": 83
       },
-      "composite": 117.69999999999999,
-      "acceleration": 48
+      "composite": 114.39999999999999,
+      "acceleration": 52
     },
     "Insurance - Property & Casualty": {
       "ticker": "insurancepropertycasualty",
       "perfs": {
-        "1D": 0.06,
-        "1W": 1.12,
-        "1M": -3.58,
-        "3M": 6.35,
-        "YTD": 8.8
+        "1D": 1.01,
+        "1W": 3.13,
+        "1M": -2.9,
+        "3M": 8.68,
+        "YTD": 9.9
       },
       "ranks": {
-        "1D": 99,
-        "1W": 78,
-        "1M": 118,
-        "3M": 39,
-        "YTD": 58
+        "1D": 19,
+        "1W": 72,
+        "1M": 121,
+        "3M": 32,
+        "YTD": 53
       },
-      "composite": 102.1,
-      "acceleration": -39
+      "composite": 102.3,
+      "acceleration": -40
     },
     "Insurance - Reinsurance": {
       "ticker": "insurancereinsurance",
       "perfs": {
-        "1D": 0.65,
-        "1W": 0.37,
-        "1M": -7.14,
-        "3M": 1.35,
-        "YTD": 17.35
+        "1D": 0.7,
+        "1W": 2.52,
+        "1M": -6.46,
+        "3M": 1.63,
+        "YTD": 18.17
       },
       "ranks": {
-        "1D": 60,
-        "1W": 95,
-        "1M": 134,
+        "1D": 43,
+        "1W": 89,
+        "1M": 138,
         "3M": 71,
-        "YTD": 32
+        "YTD": 28
       },
-      "composite": 119.89999999999999,
-      "acceleration": -24
+      "composite": 121.49999999999999,
+      "acceleration": -18
     },
     "Insurance - Specialty": {
       "ticker": "insurancespecialty",
       "perfs": {
-        "1D": 1.14,
-        "1W": 1.6,
-        "1M": -4.18,
-        "3M": -5.91,
-        "YTD": -11.27
+        "1D": 0.52,
+        "1W": 2.95,
+        "1M": -4.2,
+        "3M": -4.54,
+        "YTD": -10.81
       },
       "ranks": {
-        "1D": 34,
-        "1W": 68,
-        "1M": 120,
-        "3M": 101,
-        "YTD": 115
+        "1D": 54,
+        "1W": 77,
+        "1M": 125,
+        "3M": 94,
+        "YTD": 114
       },
-      "composite": 107.69999999999999,
-      "acceleration": 33
+      "composite": 112.30000000000001,
+      "acceleration": 17
     },
     "Insurance Brokers": {
       "ticker": "insurancebrokers",
       "perfs": {
-        "1D": 0.1,
-        "1W": 0.94,
-        "1M": 0.49,
-        "3M": 17.44,
-        "YTD": 2.71
+        "1D": 0.36,
+        "1W": 2.02,
+        "1M": 0.27,
+        "3M": 18.87,
+        "YTD": 3.07
       },
       "ranks": {
-        "1D": 95,
-        "1W": 84,
-        "1M": 80,
-        "3M": 4,
+        "1D": 59,
+        "1W": 95,
+        "1M": 100,
+        "3M": 5,
         "YTD": 71
       },
-      "composite": 73.2,
-      "acceleration": -80
+      "composite": 89.5,
+      "acceleration": -90
     },
     "Integrated Freight & Logistics": {
       "ticker": "integratedfreightlogistics",
       "perfs": {
-        "1D": 0.95,
-        "1W": 2.22,
-        "1M": 0.08,
-        "3M": 5.81,
-        "YTD": 13.38
+        "1D": 0.83,
+        "1W": 5.05,
+        "1M": 3.91,
+        "3M": 7.34,
+        "YTD": 14.33
       },
       "ranks": {
-        "1D": 45,
-        "1W": 60,
-        "1M": 85,
-        "3M": 42,
-        "YTD": 41
+        "1D": 31,
+        "1W": 43,
+        "1M": 69,
+        "3M": 39,
+        "YTD": 37
       },
-      "composite": 75.7,
-      "acceleration": -18
+      "composite": 60.8,
+      "acceleration": -4
     },
     "Internet Content & Information": {
       "ticker": "internetcontentinformation",
       "perfs": {
-        "1D": 2.26,
-        "1W": 8.65,
-        "1M": 10.31,
-        "3M": -12.38,
-        "YTD": -4.05
+        "1D": 0.43,
+        "1W": 10.34,
+        "1M": 14.89,
+        "3M": -9.96,
+        "YTD": -3.64
       },
       "ranks": {
-        "1D": 7,
-        "1W": 12,
-        "1M": 14,
-        "3M": 119,
-        "YTD": 97
+        "1D": 56,
+        "1W": 7,
+        "1M": 11,
+        "3M": 113,
+        "YTD": 95
       },
-      "composite": 24.1,
-      "acceleration": 107
+      "composite": 20.4,
+      "acceleration": 106
     },
     "Internet Retail": {
       "ticker": "internetretail",
       "perfs": {
-        "1D": 1.8,
-        "1W": 5.38,
-        "1M": 4.64,
-        "3M": 1.49,
-        "YTD": 4.19
+        "1D": 1.08,
+        "1W": 7.66,
+        "1M": 9.91,
+        "3M": 5.03,
+        "YTD": 5.31
       },
       "ranks": {
-        "1D": 11,
-        "1W": 31,
-        "1M": 40,
-        "3M": 70,
-        "YTD": 68
+        "1D": 16,
+        "1W": 20,
+        "1M": 29,
+        "3M": 56,
+        "YTD": 64
       },
-      "composite": 41.2,
-      "acceleration": 39
+      "composite": 29.9,
+      "acceleration": 36
     },
     "Leisure": {
       "ticker": "leisure",
       "perfs": {
-        "1D": -1.56,
-        "1W": -2.66,
-        "1M": -3.52,
-        "3M": 10.4,
-        "YTD": -3.8
+        "1D": 0.09,
+        "1W": -0.24,
+        "1M": -0.8,
+        "3M": 11.76,
+        "YTD": -3.72
       },
       "ranks": {
-        "1D": 138,
-        "1W": 133,
-        "1M": 116,
-        "3M": 18,
+        "1D": 76,
+        "1W": 131,
+        "1M": 108,
+        "3M": 20,
         "YTD": 96
       },
-      "composite": 109.59999999999998,
-      "acceleration": -115
+      "composite": 103.8,
+      "acceleration": -111
     },
     "Lodging": {
       "ticker": "lodging",
       "perfs": {
         "1D": -0.11,
-        "1W": -2.44,
-        "1M": -2.36,
-        "3M": 14.75,
-        "YTD": 22.97
+        "1W": 0.1,
+        "1M": -0.76,
+        "3M": 14.26,
+        "YTD": 22.84
       },
       "ranks": {
-        "1D": 105,
-        "1W": 131,
-        "1M": 105,
-        "3M": 7,
-        "YTD": 17
+        "1D": 86,
+        "1W": 122,
+        "1M": 107,
+        "3M": 9,
+        "YTD": 18
       },
-      "composite": 100.4,
-      "acceleration": -124
+      "composite": 100.2,
+      "acceleration": -113
     },
     "Lumber & Wood Production": {
       "ticker": "lumberwoodproduction",
       "perfs": {
-        "1D": 0.14,
-        "1W": -4.19,
-        "1M": -6.6,
-        "3M": -11.63,
-        "YTD": -5.15
+        "1D": -0.2,
+        "1W": -1.44,
+        "1M": -6.33,
+        "3M": -10.58,
+        "YTD": -5.33
       },
       "ranks": {
         "1D": 93,
-        "1W": 140,
-        "1M": 133,
-        "3M": 117,
-        "YTD": 100
+        "1W": 138,
+        "1M": 137,
+        "3M": 116,
+        "YTD": 101
       },
-      "composite": 132.79999999999998,
-      "acceleration": -23
+      "composite": 135.1,
+      "acceleration": -22
     },
     "Luxury Goods": {
       "ticker": "luxurygoods",
       "perfs": {
-        "1D": 0.85,
-        "1W": 0.91,
-        "1M": -1.0,
-        "3M": 8.17,
-        "YTD": -3.66
+        "1D": -0.37,
+        "1W": 3.86,
+        "1M": 2.1,
+        "3M": 9.75,
+        "YTD": -4.01
       },
       "ranks": {
-        "1D": 51,
-        "1W": 85,
-        "1M": 91,
-        "3M": 28,
-        "YTD": 93
+        "1D": 99,
+        "1W": 60,
+        "1M": 85,
+        "3M": 26,
+        "YTD": 98
       },
-      "composite": 83.49999999999999,
-      "acceleration": -57
+      "composite": 74.1,
+      "acceleration": -34
     },
     "Marine Shipping": {
       "ticker": "marineshipping",
       "perfs": {
-        "1D": 1.12,
-        "1W": 6.74,
-        "1M": 5.02,
-        "3M": -4.79,
-        "YTD": 44.82
+        "1D": 1.17,
+        "1W": 9.41,
+        "1M": 8.0,
+        "3M": -2.44,
+        "YTD": 46.51
       },
       "ranks": {
-        "1D": 36,
-        "1W": 20,
-        "1M": 35,
-        "3M": 93,
+        "1D": 12,
+        "1W": 13,
+        "1M": 36,
+        "3M": 86,
         "YTD": 5
       },
-      "composite": 37.8,
+      "composite": 36.4,
       "acceleration": 73
     },
     "Medical Care Facilities": {
       "ticker": "medicalcarefacilities",
       "perfs": {
-        "1D": 0.67,
-        "1W": 2.96,
-        "1M": 7.33,
-        "3M": 9.24,
-        "YTD": 18.36
+        "1D": 0.99,
+        "1W": 5.84,
+        "1M": 6.36,
+        "3M": 11.44,
+        "YTD": 19.53
       },
       "ranks": {
-        "1D": 59,
-        "1W": 49,
-        "1M": 21,
-        "3M": 21,
-        "YTD": 28
+        "1D": 22,
+        "1W": 34,
+        "1M": 48,
+        "3M": 22,
+        "YTD": 22
       },
-      "composite": 26.6,
-      "acceleration": -28
+      "composite": 42.599999999999994,
+      "acceleration": -12
     },
     "Medical Devices": {
       "ticker": "medicaldevices",
       "perfs": {
-        "1D": 0.48,
-        "1W": 1.39,
-        "1M": 0.01,
-        "3M": 5.74,
-        "YTD": -11.33
+        "1D": 0.13,
+        "1W": 1.41,
+        "1M": 1.52,
+        "3M": 7.17,
+        "YTD": -11.2
       },
       "ranks": {
         "1D": 75,
-        "1W": 76,
-        "1M": 86,
-        "3M": 43,
+        "1W": 103,
+        "1M": 89,
+        "3M": 41,
         "YTD": 116
       },
-      "composite": 79.69999999999999,
-      "acceleration": -33
+      "composite": 87.0,
+      "acceleration": -62
     },
     "Medical Distribution": {
       "ticker": "medicaldistribution",
       "perfs": {
-        "1D": 0.04,
-        "1W": 0.11,
-        "1M": 0.36,
-        "3M": 16.52,
-        "YTD": 21.34
+        "1D": 2.03,
+        "1W": 3.19,
+        "1M": 2.23,
+        "3M": 19.98,
+        "YTD": 23.79
       },
       "ranks": {
-        "1D": 100,
-        "1W": 100,
-        "1M": 83,
-        "3M": 5,
-        "YTD": 20
+        "1D": 4,
+        "1W": 71,
+        "1M": 81,
+        "3M": 4,
+        "YTD": 14
       },
-      "composite": 78.6,
-      "acceleration": -95
+      "composite": 71.3,
+      "acceleration": -67
     },
     "Medical Instruments & Supplies": {
       "ticker": "medicalinstrumentssupplies",
       "perfs": {
-        "1D": 0.99,
-        "1W": 2.43,
-        "1M": 2.05,
-        "3M": 7.49,
-        "YTD": -3.71
+        "1D": 0.33,
+        "1W": 3.9,
+        "1M": 3.91,
+        "3M": 8.45,
+        "YTD": -3.39
       },
       "ranks": {
-        "1D": 43,
-        "1W": 55,
-        "1M": 66,
-        "3M": 32,
-        "YTD": 95
+        "1D": 62,
+        "1W": 59,
+        "1M": 70,
+        "3M": 35,
+        "YTD": 94
       },
-      "composite": 60.4,
-      "acceleration": -23
+      "composite": 64.3,
+      "acceleration": -24
     },
     "Metal Fabrication": {
       "ticker": "metalfabrication",
       "perfs": {
-        "1D": 1.55,
-        "1W": 6.16,
-        "1M": 13.08,
-        "3M": 5.62,
-        "YTD": 18.06
+        "1D": -0.26,
+        "1W": 6.65,
+        "1M": 18.67,
+        "3M": 6.22,
+        "YTD": 17.75
       },
       "ranks": {
-        "1D": 17,
-        "1W": 25,
-        "1M": 9,
-        "3M": 44,
-        "YTD": 29
+        "1D": 98,
+        "1W": 24,
+        "1M": 6,
+        "3M": 46,
+        "YTD": 31
       },
-      "composite": 15.700000000000001,
-      "acceleration": 19
+      "composite": 13.600000000000001,
+      "acceleration": 22
     },
     "Mortgage Finance": {
       "ticker": "mortgagefinance",
       "perfs": {
-        "1D": 1.55,
-        "1W": 0.97,
-        "1M": 17.56,
-        "3M": 18.74,
-        "YTD": -25.7
+        "1D": -0.72,
+        "1W": 2.28,
+        "1M": 13.04,
+        "3M": 23.07,
+        "YTD": -26.23
       },
       "ranks": {
-        "1D": 18,
-        "1W": 82,
-        "1M": 4,
-        "3M": 3,
+        "1D": 116,
+        "1W": 92,
+        "1M": 19,
+        "3M": 2,
         "YTD": 136
       },
-      "composite": 19.500000000000004,
-      "acceleration": -79
+      "composite": 31.900000000000002,
+      "acceleration": -90
     },
     "Oil & Gas Drilling": {
       "ticker": "oilgasdrilling",
       "perfs": {
-        "1D": 1.4,
-        "1W": 11.97,
-        "1M": 8.9,
-        "3M": -6.76,
-        "YTD": 32.95
+        "1D": 0.01,
+        "1W": 12.38,
+        "1M": 11.73,
+        "3M": -6.12,
+        "YTD": 32.96
       },
       "ranks": {
-        "1D": 24,
-        "1W": 6,
-        "1M": 18,
-        "3M": 103,
-        "YTD": 7
+        "1D": 81,
+        "1W": 4,
+        "1M": 24,
+        "3M": 104,
+        "YTD": 9
       },
-      "composite": 24.1,
-      "acceleration": 97
+      "composite": 28.0,
+      "acceleration": 100
     },
     "Oil & Gas E&P": {
       "ticker": "oilgasep",
       "perfs": {
-        "1D": 1.34,
-        "1W": 3.15,
-        "1M": -2.98,
-        "3M": -5.09,
-        "YTD": 20.97
+        "1D": 2.18,
+        "1W": 8.1,
+        "1M": -0.29,
+        "3M": -3.99,
+        "YTD": 23.61
       },
       "ranks": {
-        "1D": 26,
-        "1W": 44,
-        "1M": 112,
-        "3M": 96,
-        "YTD": 21
+        "1D": 2,
+        "1W": 18,
+        "1M": 101,
+        "3M": 92,
+        "YTD": 15
       },
-      "composite": 96.79999999999998,
-      "acceleration": 52
+      "composite": 83.49999999999999,
+      "acceleration": 74
     },
     "Oil & Gas Equipment & Services": {
       "ticker": "oilgasequipmentservices",
       "perfs": {
-        "1D": 1.55,
-        "1W": 8.7,
-        "1M": 0.63,
-        "3M": -11.0,
-        "YTD": 18.37
+        "1D": 0.41,
+        "1W": 10.11,
+        "1M": 5.79,
+        "3M": -10.91,
+        "YTD": 18.79
       },
       "ranks": {
-        "1D": 19,
-        "1W": 11,
-        "1M": 79,
-        "3M": 112,
-        "YTD": 26
+        "1D": 57,
+        "1W": 9,
+        "1M": 55,
+        "3M": 118,
+        "YTD": 24
       },
-      "composite": 68.7,
-      "acceleration": 101
+      "composite": 52.099999999999994,
+      "acceleration": 109
     },
     "Oil & Gas Integrated": {
       "ticker": "oilgasintegrated",
       "perfs": {
-        "1D": 1.47,
-        "1W": 3.26,
-        "1M": -1.22,
-        "3M": -4.06,
-        "YTD": 32.17
+        "1D": 1.81,
+        "1W": 8.13,
+        "1M": 0.68,
+        "3M": -3.89,
+        "YTD": 34.56
       },
       "ranks": {
-        "1D": 21,
-        "1W": 43,
+        "1D": 5,
+        "1W": 17,
         "1M": 95,
-        "3M": 89,
-        "YTD": 10
+        "3M": 91,
+        "YTD": 7
       },
-      "composite": 84.0,
-      "acceleration": 46
+      "composite": 79.0,
+      "acceleration": 74
     },
     "Oil & Gas Midstream": {
       "ticker": "oilgasmidstream",
       "perfs": {
-        "1D": 1.42,
-        "1W": 4.11,
-        "1M": 5.53,
-        "3M": 1.93,
-        "YTD": 23.6
+        "1D": 0.58,
+        "1W": 6.65,
+        "1M": 7.87,
+        "3M": 2.64,
+        "YTD": 24.32
       },
       "ranks": {
-        "1D": 23,
-        "1W": 39,
-        "1M": 32,
-        "3M": 64,
-        "YTD": 15
+        "1D": 48,
+        "1W": 25,
+        "1M": 38,
+        "3M": 66,
+        "YTD": 13
       },
-      "composite": 36.6,
-      "acceleration": 25
+      "composite": 38.199999999999996,
+      "acceleration": 41
     },
     "Oil & Gas Refining & Marketing": {
       "ticker": "oilgasrefiningmarketing",
       "perfs": {
-        "1D": 0.82,
-        "1W": 6.39,
-        "1M": 1.61,
-        "3M": -8.22,
-        "YTD": 95.27
+        "1D": 1.19,
+        "1W": 9.91,
+        "1M": 3.96,
+        "3M": -6.88,
+        "YTD": 97.59
       },
       "ranks": {
-        "1D": 53,
-        "1W": 22,
-        "1M": 70,
-        "3M": 108,
+        "1D": 11,
+        "1W": 11,
+        "1M": 67,
+        "3M": 106,
         "YTD": 1
       },
-      "composite": 64.2,
-      "acceleration": 86
+      "composite": 59.7,
+      "acceleration": 95
     },
     "Other Industrial Metals & Mining": {
       "ticker": "otherindustrialmetalsmining",
       "perfs": {
-        "1D": 1.83,
-        "1W": 5.28,
-        "1M": 6.47,
-        "3M": -20.86,
-        "YTD": 1.68
+        "1D": -0.61,
+        "1W": 5.16,
+        "1M": 9.13,
+        "3M": -18.8,
+        "YTD": 1.06
       },
       "ranks": {
-        "1D": 10,
-        "1W": 33,
-        "1M": 27,
-        "3M": 133,
-        "YTD": 76
+        "1D": 111,
+        "1W": 41,
+        "1M": 32,
+        "3M": 132,
+        "YTD": 79
       },
-      "composite": 38.8,
-      "acceleration": 100
+      "composite": 43.800000000000004,
+      "acceleration": 91
     },
     "Other Precious Metals & Mining": {
       "ticker": "otherpreciousmetalsmining",
       "perfs": {
-        "1D": -0.45,
-        "1W": 1.89,
-        "1M": 2.17,
-        "3M": -31.33,
-        "YTD": -31.38
+        "1D": -0.44,
+        "1W": 1.32,
+        "1M": 8.68,
+        "3M": -27.98,
+        "YTD": -31.69
       },
       "ranks": {
-        "1D": 118,
-        "1W": 63,
-        "1M": 64,
-        "3M": 142,
+        "1D": 101,
+        "1W": 105,
+        "1M": 33,
+        "3M": 139,
         "YTD": 138
       },
-      "composite": 71.6,
-      "acceleration": 79
+      "composite": 57.99999999999999,
+      "acceleration": 34
     },
     "Packaged Foods": {
       "ticker": "packagedfoods",
       "perfs": {
-        "1D": -0.46,
-        "1W": -2.11,
-        "1M": -5.12,
-        "3M": -4.11,
-        "YTD": -14.26
+        "1D": 0.77,
+        "1W": -0.21,
+        "1M": -5.43,
+        "3M": -2.31,
+        "YTD": -13.59
       },
       "ranks": {
-        "1D": 119,
-        "1W": 128,
-        "1M": 127,
-        "3M": 91,
+        "1D": 36,
+        "1W": 130,
+        "1M": 135,
+        "3M": 85,
         "YTD": 120
       },
-      "composite": 123.6,
-      "acceleration": -37
+      "composite": 129.0,
+      "acceleration": -45
     },
     "Packaging & Containers": {
       "ticker": "packagingcontainers",
       "perfs": {
-        "1D": -0.22,
-        "1W": -3.21,
-        "1M": -2.01,
-        "3M": -5.36,
-        "YTD": -0.88
+        "1D": 0.19,
+        "1W": -0.18,
+        "1M": -0.68,
+        "3M": -5.01,
+        "YTD": -0.69
       },
       "ranks": {
-        "1D": 107,
-        "1W": 136,
-        "1M": 103,
-        "3M": 99,
+        "1D": 72,
+        "1W": 129,
+        "1M": 106,
+        "3M": 96,
         "YTD": 87
       },
-      "composite": 109.2,
-      "acceleration": -37
+      "composite": 109.6,
+      "acceleration": -33
     },
     "Paper & Paper Products": {
       "ticker": "paperpaperproducts",
       "perfs": {
-        "1D": 1.58,
-        "1W": -2.62,
-        "1M": -7.95,
-        "3M": -11.08,
-        "YTD": -11.84
+        "1D": -0.44,
+        "1W": 0.9,
+        "1M": -6.65,
+        "3M": -8.54,
+        "YTD": -12.24
       },
       "ranks": {
-        "1D": 15,
-        "1W": 132,
-        "1M": 138,
-        "3M": 114,
-        "YTD": 117
+        "1D": 102,
+        "1W": 113,
+        "1M": 139,
+        "3M": 111,
+        "YTD": 118
       },
-      "composite": 134.4,
-      "acceleration": -18
+      "composite": 131.0,
+      "acceleration": -2
     },
     "Personal Services": {
       "ticker": "personalservices",
       "perfs": {
-        "1D": 1.32,
-        "1W": 1.02,
-        "1M": 1.38,
-        "3M": 5.9,
-        "YTD": -19.42
+        "1D": -0.5,
+        "1W": 3.13,
+        "1M": 1.34,
+        "3M": 6.35,
+        "YTD": -19.83
       },
       "ranks": {
-        "1D": 27,
-        "1W": 80,
-        "1M": 71,
-        "3M": 40,
-        "YTD": 129
+        "1D": 107,
+        "1W": 73,
+        "1M": 90,
+        "3M": 44,
+        "YTD": 130
       },
-      "composite": 69.69999999999999,
-      "acceleration": -40
+      "composite": 82.0,
+      "acceleration": -29
     },
     "Pharmaceutical Retailers": {
       "ticker": "pharmaceuticalretailers",
       "perfs": {
-        "1D": 0.71,
-        "1W": -3.4,
-        "1M": -7.14,
-        "3M": -28.47,
-        "YTD": -49.81
+        "1D": -0.98,
+        "1W": -2.5,
+        "1M": -5.39,
+        "3M": -28.3,
+        "YTD": -50.3
       },
       "ranks": {
-        "1D": 57,
-        "1W": 137,
-        "1M": 135,
+        "1D": 124,
+        "1W": 142,
+        "1M": 134,
         "3M": 140,
         "YTD": 144
       },
-      "composite": 135.9,
-      "acceleration": 3
+      "composite": 136.2,
+      "acceleration": -2
     },
     "Pollution & Treatment Controls": {
       "ticker": "pollutiontreatmentcontrols",
       "perfs": {
-        "1D": -0.26,
-        "1W": 1.69,
-        "1M": 2.36,
-        "3M": 8.36,
-        "YTD": 5.16
+        "1D": 0.09,
+        "1W": 3.83,
+        "1M": 3.06,
+        "3M": 8.52,
+        "YTD": 5.26
       },
       "ranks": {
-        "1D": 109,
-        "1W": 66,
-        "1M": 63,
-        "3M": 25,
+        "1D": 77,
+        "1W": 61,
+        "1M": 75,
+        "3M": 34,
         "YTD": 65
       },
-      "composite": 59.8,
-      "acceleration": -41
+      "composite": 68.10000000000001,
+      "acceleration": -27
     },
     "Publishing": {
       "ticker": "publishing",
       "perfs": {
-        "1D": 2.35,
-        "1W": 1.58,
-        "1M": 4.5,
-        "3M": 9.21,
-        "YTD": 16.68
+        "1D": 1.01,
+        "1W": 3.83,
+        "1M": 6.04,
+        "3M": 13.15,
+        "YTD": 17.86
       },
       "ranks": {
-        "1D": 4,
-        "1W": 69,
-        "1M": 41,
-        "3M": 22,
-        "YTD": 35
+        "1D": 20,
+        "1W": 62,
+        "1M": 51,
+        "3M": 14,
+        "YTD": 29
       },
-      "composite": 44.7,
-      "acceleration": -47
+      "composite": 49.49999999999999,
+      "acceleration": -48
     },
     "Railroads": {
       "ticker": "railroads",
       "perfs": {
-        "1D": 0.78,
-        "1W": 0.38,
-        "1M": -1.91,
-        "3M": 2.02,
-        "YTD": 22.79
+        "1D": 0.65,
+        "1W": 2.61,
+        "1M": 0.52,
+        "3M": 2.16,
+        "YTD": 23.59
       },
       "ranks": {
-        "1D": 54,
-        "1W": 94,
-        "1M": 102,
-        "3M": 63,
-        "YTD": 18
+        "1D": 45,
+        "1W": 83,
+        "1M": 96,
+        "3M": 68,
+        "YTD": 16
       },
-      "composite": 96.49999999999999,
-      "acceleration": -31
+      "composite": 90.59999999999998,
+      "acceleration": -15
     },
     "Real Estate - Development": {
       "ticker": "realestatedevelopment",
       "perfs": {
-        "1D": -0.84,
-        "1W": -6.89,
-        "1M": -11.25,
-        "3M": -27.71,
-        "YTD": -25.35
+        "1D": 1.53,
+        "1W": -1.67,
+        "1M": -9.57,
+        "3M": -24.54,
+        "YTD": -24.21
       },
       "ranks": {
-        "1D": 128,
-        "1W": 143,
-        "1M": 143,
-        "3M": 139,
-        "YTD": 135
+        "1D": 6,
+        "1W": 139,
+        "1M": 142,
+        "3M": 136,
+        "YTD": 132
       },
-      "composite": 142.6,
-      "acceleration": -4
+      "composite": 140.79999999999998,
+      "acceleration": -3
     },
     "Real Estate - Diversified": {
       "ticker": "realestatediversified",
       "perfs": {
-        "1D": 0.72,
-        "1W": 0.56,
-        "1M": -5.12,
-        "3M": 3.1,
-        "YTD": 1.1
+        "1D": 1.49,
+        "1W": 4.27,
+        "1M": -0.9,
+        "3M": 6.22,
+        "YTD": 2.6
       },
       "ranks": {
-        "1D": 56,
-        "1W": 93,
-        "1M": 128,
-        "3M": 57,
-        "YTD": 78
+        "1D": 7,
+        "1W": 54,
+        "1M": 109,
+        "3M": 47,
+        "YTD": 73
       },
-      "composite": 113.89999999999999,
-      "acceleration": -36
+      "composite": 91.8,
+      "acceleration": -7
     },
     "Real Estate Services": {
       "ticker": "realestateservices",
       "perfs": {
-        "1D": 1.73,
-        "1W": 2.08,
-        "1M": 3.38,
-        "3M": 0.55,
-        "YTD": -19.78
+        "1D": 0.73,
+        "1W": 4.05,
+        "1M": 5.56,
+        "3M": 3.97,
+        "YTD": -19.22
       },
       "ranks": {
-        "1D": 13,
-        "1W": 62,
-        "1M": 51,
-        "3M": 74,
-        "YTD": 130
+        "1D": 40,
+        "1W": 57,
+        "1M": 58,
+        "3M": 62,
+        "YTD": 129
       },
-      "composite": 55.49999999999999,
-      "acceleration": 12
+      "composite": 58.199999999999996,
+      "acceleration": 5
     },
     "Recreational Vehicles": {
       "ticker": "recreationalvehicles",
       "perfs": {
-        "1D": 1.53,
-        "1W": 1.62,
-        "1M": -8.23,
-        "3M": 2.08,
-        "YTD": -16.42
+        "1D": 0.09,
+        "1W": 4.72,
+        "1M": -7.17,
+        "3M": 4.02,
+        "YTD": -16.34
       },
       "ranks": {
-        "1D": 20,
-        "1W": 67,
-        "1M": 139,
+        "1D": 78,
+        "1W": 48,
+        "1M": 140,
         "3M": 61,
-        "YTD": 124
+        "YTD": 125
       },
-      "composite": 116.8,
-      "acceleration": -6
+      "composite": 113.69999999999999,
+      "acceleration": 13
     },
     "REIT - Diversified": {
       "ticker": "reitdiversified",
       "perfs": {
-        "1D": 0.62,
-        "1W": -1.32,
-        "1M": -0.32,
-        "3M": -3.33,
-        "YTD": -8.53
+        "1D": 0.61,
+        "1W": -0.14,
+        "1M": 0.69,
+        "3M": -1.44,
+        "YTD": -7.97
       },
       "ranks": {
-        "1D": 65,
-        "1W": 118,
-        "1M": 88,
-        "3M": 85,
-        "YTD": 108
+        "1D": 47,
+        "1W": 128,
+        "1M": 94,
+        "3M": 82,
+        "YTD": 107
       },
-      "composite": 93.69999999999999,
-      "acceleration": -33
+      "composite": 99.60000000000001,
+      "acceleration": -46
     },
     "REIT - Healthcare Facilities": {
       "ticker": "reithealthcarefacilities",
       "perfs": {
-        "1D": 0.75,
-        "1W": 0.66,
-        "1M": 5.1,
-        "3M": 7.21,
-        "YTD": 26.2
+        "1D": 1.0,
+        "1W": 2.71,
+        "1M": 7.1,
+        "3M": 8.74,
+        "YTD": 27.45
       },
       "ranks": {
-        "1D": 55,
-        "1W": 92,
-        "1M": 34,
-        "3M": 34,
-        "YTD": 11
+        "1D": 21,
+        "1W": 82,
+        "1M": 41,
+        "3M": 30,
+        "YTD": 10
       },
-      "composite": 45.6,
-      "acceleration": -58
+      "composite": 48.1,
+      "acceleration": -52
     },
     "REIT - Hotel & Motel": {
       "ticker": "reithotelmotel",
       "perfs": {
-        "1D": -0.46,
-        "1W": -4.24,
-        "1M": -3.84,
-        "3M": 7.34,
-        "YTD": 40.09
+        "1D": 1.41,
+        "1W": -1.11,
+        "1M": -1.61,
+        "3M": 9.51,
+        "YTD": 42.07
       },
       "ranks": {
-        "1D": 120,
-        "1W": 141,
-        "1M": 119,
-        "3M": 33,
+        "1D": 8,
+        "1W": 136,
+        "1M": 115,
+        "3M": 27,
         "YTD": 6
       },
-      "composite": 114.8,
-      "acceleration": -108
+      "composite": 110.4,
+      "acceleration": -109
     },
     "REIT - Industrial": {
       "ticker": "reitindustrial",
       "perfs": {
-        "1D": -0.28,
-        "1W": 0.2,
-        "1M": 1.13,
-        "3M": 0.18,
-        "YTD": 7.66
+        "1D": 0.75,
+        "1W": 1.88,
+        "1M": 2.61,
+        "3M": 2.19,
+        "YTD": 8.47
       },
       "ranks": {
-        "1D": 110,
-        "1W": 97,
-        "1M": 74,
-        "3M": 75,
-        "YTD": 60
+        "1D": 38,
+        "1W": 100,
+        "1M": 77,
+        "3M": 67,
+        "YTD": 57
       },
-      "composite": 78.7,
-      "acceleration": -22
+      "composite": 80.60000000000001,
+      "acceleration": -33
     },
     "REIT - Mortgage": {
       "ticker": "reitmortgage",
       "perfs": {
-        "1D": 2.76,
-        "1W": 1.44,
-        "1M": 4.76,
-        "3M": -18.15,
-        "YTD": -27.23
+        "1D": 0.19,
+        "1W": 4.33,
+        "1M": 6.36,
+        "3M": -15.83,
+        "YTD": -27.12
       },
       "ranks": {
-        "1D": 2,
-        "1W": 75,
-        "1M": 38,
-        "3M": 127,
+        "1D": 73,
+        "1W": 53,
+        "1M": 49,
+        "3M": 124,
         "YTD": 137
       },
-      "composite": 54.3,
-      "acceleration": 52
+      "composite": 57.3,
+      "acceleration": 71
     },
     "REIT - Office": {
       "ticker": "reitoffice",
       "perfs": {
-        "1D": 1.08,
-        "1W": 1.36,
-        "1M": 0.81,
-        "3M": -4.07,
-        "YTD": -1.95
+        "1D": -0.23,
+        "1W": 0.94,
+        "1M": 2.09,
+        "3M": -1.52,
+        "YTD": -2.17
       },
       "ranks": {
-        "1D": 38,
-        "1W": 77,
-        "1M": 76,
-        "3M": 90,
+        "1D": 96,
+        "1W": 111,
+        "1M": 86,
+        "3M": 83,
         "YTD": 89
       },
-      "composite": 77.6,
-      "acceleration": 13
+      "composite": 90.7,
+      "acceleration": -28
     },
     "REIT - Residential": {
       "ticker": "reitresidential",
       "perfs": {
-        "1D": 0.65,
-        "1W": -0.3,
-        "1M": 4.07,
-        "3M": 3.05,
-        "YTD": -0.59
+        "1D": 1.09,
+        "1W": 1.27,
+        "1M": 4.98,
+        "3M": 5.6,
+        "YTD": 0.49
       },
       "ranks": {
-        "1D": 61,
-        "1W": 105,
-        "1M": 44,
-        "3M": 58,
-        "YTD": 85
+        "1D": 14,
+        "1W": 106,
+        "1M": 61,
+        "3M": 50,
+        "YTD": 82
       },
-      "composite": 57.599999999999994,
-      "acceleration": -47
+      "composite": 68.9,
+      "acceleration": -56
     },
     "REIT - Retail": {
       "ticker": "reitretail",
       "perfs": {
-        "1D": -0.29,
-        "1W": -1.87,
-        "1M": -1.29,
-        "3M": 3.39,
-        "YTD": 9.71
+        "1D": 0.86,
+        "1W": 0.63,
+        "1M": -0.44,
+        "3M": 5.47,
+        "YTD": 10.65
       },
       "ranks": {
-        "1D": 112,
-        "1W": 126,
-        "1M": 96,
-        "3M": 55,
-        "YTD": 53
+        "1D": 30,
+        "1W": 117,
+        "1M": 103,
+        "3M": 52,
+        "YTD": 51
       },
-      "composite": 97.89999999999999,
-      "acceleration": -71
+      "composite": 100.7,
+      "acceleration": -65
     },
     "REIT - Specialty": {
       "ticker": "reitspecialty",
       "perfs": {
-        "1D": 0.09,
-        "1W": 5.45,
-        "1M": 4.27,
-        "3M": 1.76,
-        "YTD": 13.2
+        "1D": 0.21,
+        "1W": 3.78,
+        "1M": 7.08,
+        "3M": 4.36,
+        "YTD": 13.44
       },
       "ranks": {
-        "1D": 96,
-        "1W": 30,
-        "1M": 43,
-        "3M": 67,
-        "YTD": 44
+        "1D": 71,
+        "1W": 63,
+        "1M": 42,
+        "3M": 59,
+        "YTD": 43
       },
-      "composite": 42.8,
-      "acceleration": 37
+      "composite": 47.9,
+      "acceleration": -4
     },
     "Rental & Leasing Services": {
       "ticker": "rentalleasingservices",
       "perfs": {
-        "1D": 0.49,
-        "1W": 4.42,
-        "1M": 3.21,
-        "3M": 6.38,
-        "YTD": 20.25
+        "1D": -0.38,
+        "1W": 5.33,
+        "1M": 9.14,
+        "3M": 7.25,
+        "YTD": 19.79
       },
       "ranks": {
-        "1D": 74,
-        "1W": 36,
-        "1M": 54,
-        "3M": 38,
-        "YTD": 23
+        "1D": 100,
+        "1W": 37,
+        "1M": 31,
+        "3M": 40,
+        "YTD": 21
       },
-      "composite": 48.8,
-      "acceleration": 2
+      "composite": 33.1,
+      "acceleration": 3
     },
     "Residential Construction": {
       "ticker": "residentialconstruction",
       "perfs": {
-        "1D": -1.66,
-        "1W": -7.75,
-        "1M": -11.14,
-        "3M": -13.51,
-        "YTD": -17.36
+        "1D": 0.74,
+        "1W": -3.93,
+        "1M": -11.25,
+        "3M": -10.56,
+        "YTD": -16.77
       },
       "ranks": {
-        "1D": 139,
+        "1D": 39,
         "1W": 144,
-        "1M": 142,
-        "3M": 122,
-        "YTD": 125
+        "1M": 143,
+        "3M": 115,
+        "YTD": 126
       },
-      "composite": 140.39999999999998,
-      "acceleration": -22
+      "composite": 140.4,
+      "acceleration": -29
     },
     "Resorts & Casinos": {
       "ticker": "resortscasinos",
       "perfs": {
-        "1D": 0.01,
-        "1W": -3.02,
-        "1M": -4.84,
-        "3M": -5.1,
-        "YTD": -24.72
+        "1D": -1.35,
+        "1W": -1.97,
+        "1M": -4.49,
+        "3M": -5.67,
+        "YTD": -25.74
       },
       "ranks": {
-        "1D": 103,
-        "1W": 134,
-        "1M": 125,
-        "3M": 97,
-        "YTD": 134
+        "1D": 130,
+        "1W": 141,
+        "1M": 126,
+        "3M": 102,
+        "YTD": 135
       },
-      "composite": 124.0,
-      "acceleration": -37
+      "composite": 126.6,
+      "acceleration": -39
     },
     "Restaurants": {
       "ticker": "restaurants",
       "perfs": {
-        "1D": -0.77,
-        "1W": -1.84,
-        "1M": 2.0,
-        "3M": 11.63,
-        "YTD": 3.07
+        "1D": 0.82,
+        "1W": 0.72,
+        "1M": 3.58,
+        "3M": 14.78,
+        "YTD": 3.92
       },
       "ranks": {
-        "1D": 125,
-        "1W": 125,
-        "1M": 67,
-        "3M": 13,
+        "1D": 33,
+        "1W": 116,
+        "1M": 72,
+        "3M": 7,
         "YTD": 70
       },
-      "composite": 73.2,
-      "acceleration": -112
+      "composite": 74.3,
+      "acceleration": -109
     },
     "Scientific & Technical Instruments": {
       "ticker": "scientifictechnicalinstruments",
       "perfs": {
-        "1D": -0.37,
-        "1W": 6.22,
-        "1M": 11.12,
-        "3M": -3.01,
-        "YTD": 32.45
+        "1D": -3.83,
+        "1W": 3.35,
+        "1M": 13.3,
+        "3M": -6.76,
+        "YTD": 27.38
       },
       "ranks": {
-        "1D": 117,
-        "1W": 23,
-        "1M": 10,
-        "3M": 82,
-        "YTD": 9
+        "1D": 142,
+        "1W": 66,
+        "1M": 17,
+        "3M": 105,
+        "YTD": 11
       },
-      "composite": 19.800000000000004,
-      "acceleration": 59
+      "composite": 35.6,
+      "acceleration": 39
     },
     "Security & Protection Services": {
       "ticker": "securityprotectionservices",
       "perfs": {
-        "1D": -0.69,
-        "1W": -0.4,
-        "1M": 2.37,
-        "3M": 13.16,
-        "YTD": 17.21
+        "1D": 0.55,
+        "1W": 1.96,
+        "1M": 5.17,
+        "3M": 13.51,
+        "YTD": 17.86
       },
       "ranks": {
-        "1D": 124,
-        "1W": 106,
-        "1M": 62,
-        "3M": 9,
-        "YTD": 33
+        "1D": 53,
+        "1W": 98,
+        "1M": 59,
+        "3M": 10,
+        "YTD": 30
       },
-      "composite": 65.5,
-      "acceleration": -97
+      "composite": 61.9,
+      "acceleration": -88
     },
     "Semiconductor Equipment & Materials": {
       "ticker": "semiconductorequipmentmaterials",
       "perfs": {
-        "1D": -2.56,
-        "1W": 9.64,
-        "1M": -0.06,
-        "3M": -27.29,
-        "YTD": 24.09
+        "1D": -5.29,
+        "1W": 4.94,
+        "1M": 3.92,
+        "3M": -30.9,
+        "YTD": 17.52
       },
       "ranks": {
-        "1D": 141,
-        "1W": 10,
-        "1M": 87,
-        "3M": 138,
-        "YTD": 13
+        "1D": 144,
+        "1W": 44,
+        "1M": 68,
+        "3M": 143,
+        "YTD": 32
       },
-      "composite": 76.7,
-      "acceleration": 128
+      "composite": 70.69999999999999,
+      "acceleration": 99
     },
     "Semiconductors": {
       "ticker": "semiconductors",
       "perfs": {
-        "1D": 0.24,
-        "1W": 13.46,
-        "1M": 5.13,
-        "3M": -25.96,
-        "YTD": 12.41
+        "1D": -3.94,
+        "1W": 10.79,
+        "1M": 14.85,
+        "3M": -27.67,
+        "YTD": 7.29
       },
       "ranks": {
-        "1D": 87,
-        "1W": 3,
-        "1M": 33,
-        "3M": 137,
-        "YTD": 48
+        "1D": 143,
+        "1W": 6,
+        "1M": 12,
+        "3M": 138,
+        "YTD": 60
       },
-      "composite": 37.4,
-      "acceleration": 134
+      "composite": 23.4,
+      "acceleration": 132
     },
     "Shell Companies": {
       "ticker": "shellcompanies",
       "perfs": {
-        "1D": -0.31,
-        "1W": 0.07,
-        "1M": 0.87,
-        "3M": 0.08,
-        "YTD": 1.46
+        "1D": -0.02,
+        "1W": 0.04,
+        "1M": 1.06,
+        "3M": 0.42,
+        "YTD": 1.54
       },
       "ranks": {
-        "1D": 113,
-        "1W": 101,
-        "1M": 75,
+        "1D": 84,
+        "1W": 124,
+        "1M": 91,
         "3M": 76,
         "YTD": 77
       },
-      "composite": 80.3,
-      "acceleration": -25
+      "composite": 96.1,
+      "acceleration": -48
     },
     "Silver": {
       "ticker": "silver",
       "perfs": {
-        "1D": 0.46,
-        "1W": 2.58,
-        "1M": 7.9,
-        "3M": -37.0,
-        "YTD": -23.55
+        "1D": -1.89,
+        "1W": 0.17,
+        "1M": 12.35,
+        "3M": -34.2,
+        "YTD": -24.99
       },
       "ranks": {
-        "1D": 77,
-        "1W": 53,
+        "1D": 136,
+        "1W": 121,
         "1M": 20,
         "3M": 144,
-        "YTD": 133
+        "YTD": 134
       },
-      "composite": 39.0,
-      "acceleration": 91
+      "composite": 52.6,
+      "acceleration": 23
     },
     "Software - Application": {
       "ticker": "softwareapplication",
       "perfs": {
-        "1D": -1.46,
-        "1W": 7.93,
-        "1M": 14.39,
-        "3M": 4.23,
-        "YTD": -7.48
+        "1D": -2.78,
+        "1W": 3.93,
+        "1M": 16.49,
+        "3M": 1.53,
+        "YTD": -10.06
       },
       "ranks": {
         "1D": 137,
-        "1W": 15,
-        "1M": 8,
-        "3M": 49,
-        "YTD": 106
+        "1W": 58,
+        "1M": 9,
+        "3M": 73,
+        "YTD": 112
       },
-      "composite": 13.5,
-      "acceleration": 34
+      "composite": 25.200000000000003,
+      "acceleration": 15
     },
     "Software - Infrastructure": {
       "ticker": "softwareinfrastructure",
       "perfs": {
-        "1D": 1.25,
-        "1W": 10.41,
-        "1M": 2.53,
-        "3M": -3.78,
-        "YTD": 5.32
+        "1D": -0.48,
+        "1W": 9.45,
+        "1M": 6.29,
+        "3M": -4.97,
+        "YTD": 4.83
       },
       "ranks": {
-        "1D": 31,
-        "1W": 9,
-        "1M": 60,
-        "3M": 87,
-        "YTD": 64
+        "1D": 106,
+        "1W": 12,
+        "1M": 50,
+        "3M": 95,
+        "YTD": 67
       },
-      "composite": 52.5,
-      "acceleration": 78
+      "composite": 46.9,
+      "acceleration": 83
     },
     "Solar": {
       "ticker": "solar",
       "perfs": {
-        "1D": 1.28,
-        "1W": 7.38,
-        "1M": 0.78,
-        "3M": -20.56,
-        "YTD": -37.48
+        "1D": -1.37,
+        "1W": 8.97,
+        "1M": 10.84,
+        "3M": -18.75,
+        "YTD": -38.34
       },
       "ranks": {
-        "1D": 30,
-        "1W": 16,
-        "1M": 77,
-        "3M": 132,
+        "1D": 131,
+        "1W": 15,
+        "1M": 27,
+        "3M": 131,
         "YTD": 141
       },
-      "composite": 70.3,
+      "composite": 35.0,
       "acceleration": 116
     },
     "Specialty Business Services": {
       "ticker": "specialtybusinessservices",
       "perfs": {
-        "1D": 0.36,
-        "1W": -0.12,
-        "1M": 3.24,
-        "3M": 11.27,
-        "YTD": -0.75
+        "1D": 0.95,
+        "1W": 3.07,
+        "1M": 4.45,
+        "3M": 13.08,
+        "YTD": 0.19
       },
       "ranks": {
-        "1D": 83,
-        "1W": 103,
-        "1M": 53,
+        "1D": 25,
+        "1W": 74,
+        "1M": 63,
         "3M": 15,
-        "YTD": 86
+        "YTD": 85
       },
-      "composite": 59.199999999999996,
-      "acceleration": -88
+      "composite": 60.39999999999999,
+      "acceleration": -59
     },
     "Specialty Chemicals": {
       "ticker": "specialtychemicals",
       "perfs": {
-        "1D": 0.65,
-        "1W": 0.19,
-        "1M": -1.41,
-        "3M": 1.19,
-        "YTD": 11.55
+        "1D": 0.0,
+        "1W": 2.54,
+        "1M": 0.28,
+        "3M": 1.16,
+        "YTD": 11.54
       },
       "ranks": {
-        "1D": 62,
-        "1W": 99,
-        "1M": 97,
-        "3M": 72,
-        "YTD": 51
+        "1D": 83,
+        "1W": 88,
+        "1M": 99,
+        "3M": 74,
+        "YTD": 49
       },
-      "composite": 94.89999999999999,
-      "acceleration": -27
+      "composite": 94.30000000000001,
+      "acceleration": -14
     },
     "Specialty Industrial Machinery": {
       "ticker": "specialtyindustrialmachinery",
       "perfs": {
-        "1D": 0.55,
-        "1W": 5.98,
-        "1M": 3.8,
-        "3M": -7.17,
-        "YTD": 5.89
+        "1D": -1.07,
+        "1W": 6.6,
+        "1M": 7.44,
+        "3M": -8.44,
+        "YTD": 4.77
       },
       "ranks": {
-        "1D": 69,
-        "1W": 27,
-        "1M": 47,
-        "3M": 104,
-        "YTD": 62
+        "1D": 125,
+        "1W": 26,
+        "1M": 39,
+        "3M": 110,
+        "YTD": 68
       },
-      "composite": 48.699999999999996,
-      "acceleration": 77
+      "composite": 43.5,
+      "acceleration": 84
     },
     "Specialty Retail": {
       "ticker": "specialtyretail",
       "perfs": {
-        "1D": -2.87,
-        "1W": -1.62,
-        "1M": -8.87,
-        "3M": -2.1,
-        "YTD": -3.67
+        "1D": -0.23,
+        "1W": 0.42,
+        "1M": -7.49,
+        "3M": -0.76,
+        "YTD": -3.01
       },
       "ranks": {
-        "1D": 143,
-        "1W": 122,
-        "1M": 140,
+        "1D": 97,
+        "1W": 119,
+        "1M": 141,
         "3M": 79,
-        "YTD": 94
+        "YTD": 91
       },
-      "composite": 130.3,
-      "acceleration": -43
+      "composite": 130.39999999999998,
+      "acceleration": -40
     },
     "Staffing & Employment Services": {
       "ticker": "staffingemploymentservices",
       "perfs": {
-        "1D": -0.79,
-        "1W": 1.54,
-        "1M": -4.44,
-        "3M": -11.07,
-        "YTD": 17.08
+        "1D": -0.14,
+        "1W": 4.81,
+        "1M": -4.92,
+        "3M": -9.9,
+        "YTD": 17.2
       },
       "ranks": {
-        "1D": 126,
-        "1W": 70,
-        "1M": 122,
-        "3M": 113,
-        "YTD": 34
+        "1D": 88,
+        "1W": 46,
+        "1M": 130,
+        "3M": 112,
+        "YTD": 33
       },
-      "composite": 110.69999999999999,
-      "acceleration": 43
+      "composite": 111.4,
+      "acceleration": 66
     },
     "Steel": {
       "ticker": "steel",
       "perfs": {
-        "1D": 1.32,
-        "1W": 6.22,
-        "1M": 3.36,
-        "3M": -5.59,
-        "YTD": 32.9
+        "1D": 0.99,
+        "1W": 8.49,
+        "1M": 9.61,
+        "3M": -3.67,
+        "YTD": 34.23
       },
       "ranks": {
-        "1D": 28,
-        "1W": 24,
-        "1M": 52,
-        "3M": 100,
+        "1D": 23,
+        "1W": 16,
+        "1M": 30,
+        "3M": 90,
         "YTD": 8
       },
-      "composite": 51.2,
-      "acceleration": 76
+      "composite": 33.2,
+      "acceleration": 74
     },
     "Telecom Services": {
       "ticker": "telecomservices",
       "perfs": {
-        "1D": 0.38,
-        "1W": 3.43,
-        "1M": 6.4,
-        "3M": 4.21,
-        "YTD": 0.31
+        "1D": 0.83,
+        "1W": 5.57,
+        "1M": 6.87,
+        "3M": 4.93,
+        "YTD": 1.14
       },
       "ranks": {
-        "1D": 82,
-        "1W": 42,
-        "1M": 29,
-        "3M": 50,
-        "YTD": 80
+        "1D": 32,
+        "1W": 36,
+        "1M": 43,
+        "3M": 57,
+        "YTD": 78
       },
-      "composite": 33.699999999999996,
-      "acceleration": 8
+      "composite": 43.0,
+      "acceleration": 21
     },
     "Textile Manufacturing": {
       "ticker": "textilemanufacturing",
       "perfs": {
-        "1D": 0.89,
-        "1W": -1.53,
-        "1M": -3.41,
-        "3M": 1.53,
-        "YTD": 19.27
+        "1D": -1.79,
+        "1W": 2.6,
+        "1M": -1.16,
+        "3M": -1.18,
+        "YTD": 17.14
       },
       "ranks": {
-        "1D": 49,
-        "1W": 121,
-        "1M": 114,
-        "3M": 68,
-        "YTD": 24
+        "1D": 135,
+        "1W": 85,
+        "1M": 112,
+        "3M": 81,
+        "YTD": 34
       },
-      "composite": 110.8,
-      "acceleration": -53
+      "composite": 103.49999999999999,
+      "acceleration": -4
     },
     "Thermal Coal": {
       "ticker": "thermalcoal",
       "perfs": {
-        "1D": 0.24,
-        "1W": 2.21,
-        "1M": -2.91,
-        "3M": -19.18,
-        "YTD": -17.59
+        "1D": 2.06,
+        "1W": 6.6,
+        "1M": 2.26,
+        "3M": -16.18,
+        "YTD": -15.89
       },
       "ranks": {
-        "1D": 88,
-        "1W": 61,
-        "1M": 110,
-        "3M": 129,
-        "YTD": 127
+        "1D": 3,
+        "1W": 27,
+        "1M": 79,
+        "3M": 126,
+        "YTD": 122
       },
-      "composite": 102.10000000000001,
-      "acceleration": 68
+      "composite": 73.3,
+      "acceleration": 99
     },
     "Tobacco": {
       "ticker": "tobacco",
       "perfs": {
-        "1D": -0.16,
-        "1W": -0.95,
-        "1M": -1.47,
-        "3M": -0.2,
-        "YTD": 12.64
+        "1D": 0.94,
+        "1W": 1.53,
+        "1M": 0.34,
+        "3M": 0.42,
+        "YTD": 13.7
       },
       "ranks": {
-        "1D": 106,
-        "1W": 112,
+        "1D": 26,
+        "1W": 102,
         "1M": 98,
         "3M": 77,
-        "YTD": 47
+        "YTD": 41
       },
-      "composite": 98.7,
-      "acceleration": -35
+      "composite": 96.7,
+      "acceleration": -25
     },
     "Tools & Accessories": {
       "ticker": "toolsaccessories",
       "perfs": {
-        "1D": 0.25,
-        "1W": 1.0,
-        "1M": -0.96,
-        "3M": -0.85,
-        "YTD": 13.3
+        "1D": 0.4,
+        "1W": 2.61,
+        "1M": 2.2,
+        "3M": -0.87,
+        "YTD": 13.75
       },
       "ranks": {
-        "1D": 86,
-        "1W": 81,
-        "1M": 90,
-        "3M": 78,
-        "YTD": 43
+        "1D": 58,
+        "1W": 84,
+        "1M": 84,
+        "3M": 80,
+        "YTD": 40
       },
-      "composite": 86.99999999999999,
-      "acceleration": -3
+      "composite": 83.6,
+      "acceleration": -4
     },
     "Travel Services": {
       "ticker": "travelservices",
       "perfs": {
-        "1D": -0.87,
-        "1W": 0.73,
-        "1M": 4.76,
-        "3M": 10.27,
-        "YTD": -7.51
+        "1D": -0.44,
+        "1W": 2.93,
+        "1M": 6.53,
+        "3M": 14.6,
+        "YTD": -7.91
       },
       "ranks": {
-        "1D": 129,
-        "1W": 89,
-        "1M": 39,
-        "3M": 19,
-        "YTD": 107
+        "1D": 103,
+        "1W": 79,
+        "1M": 46,
+        "3M": 8,
+        "YTD": 106
       },
-      "composite": 46.99999999999999,
-      "acceleration": -70
+      "composite": 48.8,
+      "acceleration": -71
     },
     "Trucking": {
       "ticker": "trucking",
       "perfs": {
-        "1D": 0.63,
-        "1W": 1.53,
-        "1M": -1.2,
-        "3M": -4.83,
-        "YTD": 15.25
+        "1D": -0.17,
+        "1W": 3.3,
+        "1M": 2.24,
+        "3M": -5.13,
+        "YTD": 15.06
       },
       "ranks": {
-        "1D": 63,
-        "1W": 72,
-        "1M": 94,
-        "3M": 94,
+        "1D": 91,
+        "1W": 67,
+        "1M": 80,
+        "3M": 97,
         "YTD": 36
       },
-      "composite": 89.60000000000001,
-      "acceleration": 22
+      "composite": 79.10000000000001,
+      "acceleration": 30
     },
     "Uranium": {
       "ticker": "uranium",
       "perfs": {
-        "1D": -0.98,
-        "1W": 5.73,
-        "1M": 6.96,
-        "3M": -32.82,
-        "YTD": -33.48
+        "1D": -0.77,
+        "1W": 5.32,
+        "1M": 13.45,
+        "3M": -30.65,
+        "YTD": -33.99
       },
       "ranks": {
-        "1D": 130,
-        "1W": 28,
-        "1M": 25,
-        "3M": 143,
+        "1D": 118,
+        "1W": 38,
+        "1M": 16,
+        "3M": 142,
         "YTD": 140
       },
-      "composite": 37.400000000000006,
-      "acceleration": 115
+      "composite": 33.0,
+      "acceleration": 104
     },
     "Utilities - Diversified": {
       "ticker": "utilitiesdiversified",
       "perfs": {
-        "1D": 0.54,
-        "1W": 0.71,
-        "1M": 3.68,
-        "3M": -2.61,
-        "YTD": -6.95
+        "1D": 0.97,
+        "1W": 2.74,
+        "1M": 5.81,
+        "3M": 1.7,
+        "YTD": -5.33
       },
       "ranks": {
-        "1D": 70,
-        "1W": 90,
-        "1M": 49,
-        "3M": 81,
-        "YTD": 103
+        "1D": 24,
+        "1W": 81,
+        "1M": 54,
+        "3M": 69,
+        "YTD": 102
       },
-      "composite": 60.4,
-      "acceleration": -9
+      "composite": 60.9,
+      "acceleration": -12
     },
     "Utilities - Independent Power Producers": {
       "ticker": "utilitiesindependentpowerproducers",
       "perfs": {
-        "1D": 3.35,
-        "1W": 16.16,
-        "1M": 14.71,
-        "3M": 6.95,
-        "YTD": -18.74
+        "1D": -0.55,
+        "1W": 13.33,
+        "1M": 21.63,
+        "3M": 7.03,
+        "YTD": -19.18
       },
       "ranks": {
-        "1D": 1,
-        "1W": 2,
-        "1M": 7,
-        "3M": 35,
+        "1D": 108,
+        "1W": 3,
+        "1M": 5,
+        "3M": 42,
         "YTD": 128
       },
-      "composite": 8.8,
-      "acceleration": 33
+      "composite": 8.3,
+      "acceleration": 39
     },
     "Utilities - Regulated Electric": {
       "ticker": "utilitiesregulatedelectric",
       "perfs": {
-        "1D": 0.16,
-        "1W": 0.69,
-        "1M": -1.63,
-        "3M": 5.49,
-        "YTD": 3.64
+        "1D": 0.79,
+        "1W": 2.38,
+        "1M": -0.67,
+        "3M": 8.58,
+        "YTD": 4.45
       },
       "ranks": {
-        "1D": 91,
+        "1D": 34,
         "1W": 91,
-        "1M": 100,
-        "3M": 45,
+        "1M": 105,
+        "3M": 33,
         "YTD": 69
       },
-      "composite": 92.7,
-      "acceleration": -46
+      "composite": 95.0,
+      "acceleration": -58
     },
     "Utilities - Regulated Gas": {
       "ticker": "utilitiesregulatedgas",
       "perfs": {
         "1D": 0.56,
-        "1W": -0.19,
-        "1M": -3.52,
-        "3M": 2.96,
-        "YTD": 0.22
+        "1W": 2.11,
+        "1M": -2.86,
+        "3M": 4.74,
+        "YTD": 0.78
       },
       "ranks": {
-        "1D": 67,
-        "1W": 104,
-        "1M": 117,
-        "3M": 59,
-        "YTD": 81
+        "1D": 52,
+        "1W": 94,
+        "1M": 120,
+        "3M": 58,
+        "YTD": 80
       },
       "composite": 108.6,
-      "acceleration": -45
+      "acceleration": -36
     },
     "Utilities - Regulated Water": {
       "ticker": "utilitiesregulatedwater",
       "perfs": {
-        "1D": -0.8,
-        "1W": -3.13,
-        "1M": 2.59,
-        "3M": 4.2,
-        "YTD": 12.01
+        "1D": 0.57,
+        "1W": -0.83,
+        "1M": 3.1,
+        "3M": 6.63,
+        "YTD": 12.65
       },
       "ranks": {
-        "1D": 127,
-        "1W": 135,
-        "1M": 58,
-        "3M": 51,
-        "YTD": 49
+        "1D": 50,
+        "1W": 134,
+        "1M": 74,
+        "3M": 43,
+        "YTD": 46
       },
-      "composite": 72.69999999999999,
-      "acceleration": -84
+      "composite": 82.89999999999999,
+      "acceleration": -91
     },
     "Utilities - Renewable": {
       "ticker": "utilitiesrenewable",
       "perfs": {
-        "1D": -0.28,
-        "1W": 7.97,
-        "1M": 18.27,
-        "3M": 8.07,
-        "YTD": 7.59
+        "1D": -1.23,
+        "1W": 6.15,
+        "1M": 21.97,
+        "3M": 8.74,
+        "YTD": 6.29
       },
       "ranks": {
-        "1D": 111,
-        "1W": 14,
-        "1M": 3,
-        "3M": 29,
+        "1D": 127,
+        "1W": 31,
+        "1M": 4,
+        "3M": 31,
         "YTD": 61
       },
-      "composite": 7.800000000000001,
-      "acceleration": 15
+      "composite": 12.1,
+      "acceleration": 0
     },
     "Waste Management": {
       "ticker": "wastemanagement",
       "perfs": {
-        "1D": -0.34,
-        "1W": -1.22,
-        "1M": -2.48,
-        "3M": 9.14,
-        "YTD": 5.05
+        "1D": 0.93,
+        "1W": 0.92,
+        "1M": -1.56,
+        "3M": 10.38,
+        "YTD": 6.03
       },
       "ranks": {
-        "1D": 114,
-        "1W": 116,
-        "1M": 107,
-        "3M": 23,
-        "YTD": 66
+        "1D": 28,
+        "1W": 112,
+        "1M": 113,
+        "3M": 24,
+        "YTD": 63
       },
-      "composite": 100.39999999999999,
-      "acceleration": -93
+      "composite": 103.9,
+      "acceleration": -88
     }
   }
 }
